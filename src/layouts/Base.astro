@@ -120,8 +120,8 @@ const jsonLd = ogType === 'article'
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <!-- Styles -->
-  <link rel="stylesheet" href="/styles/global.css" />
-  {ogType === 'article' && <link rel="stylesheet" href="/styles/article.css" />}
+  <link rel="stylesheet" href="/styles/global.css?v=2.11" />
+  {ogType === 'article' && <link rel="stylesheet" href="/styles/article.css?v=2.11" />}
 
   <!-- Google Analytics -->
   <!-- Visit counts (Cloudflare Web Analytics, cookieless) + owner-traffic marker (yv-internal v5; source: _shared/internal.js) -->
@@ -200,7 +200,7 @@ const jsonLd = ogType === 'article'
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="logo">yeah<span>dev</span> <span class="version">v2.10</span></a>
+      <a href="/" class="logo">yeah<span>dev</span> <span class="version">v2.11</span></a>
       <nav class="nav">
         <div class="nav-dropdown">
           <a href="/#articles" class="nav-dropdown-trigger"><span data-i18n="nav.articles">Articles</span> <span class="nav-caret">▾</span></a>

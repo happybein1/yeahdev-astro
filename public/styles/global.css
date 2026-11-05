@@ -147,6 +147,19 @@ body {
 .nav-dropdown-menu a:last-child { border-bottom: none; }
 .nav-dropdown-menu a:hover { background: #242424; color: var(--paper); }
 
+/* ---- Header on phones (v2.11) ----
+   The bar was wider than a phone screen, which pushed the whole page sideways and opened the
+   Articles menu off the left edge. On small screens it becomes two rows: logo + EN|FR on top,
+   the three links below; the menu opens down from Articles, as wide as the screen. */
+@media (max-width: 640px) {
+  .header-inner { position: relative; flex-wrap: wrap; height: auto; padding-top: 0.7rem; padding-bottom: 0.15rem; }
+  .nav { width: 100%; gap: 0; justify-content: space-between; padding: 0.55rem 0 0.6rem; }
+  .nav a { font-size: 0.78rem; letter-spacing: 0.06em; }
+  .lang-toggle { position: absolute; top: 0.6rem; right: clamp(1.25rem, 4vw, 2.5rem); margin-left: 0; }
+  .nav-dropdown-menu { left: 0; right: auto; top: calc(100% + 10px); min-width: 0; width: min(340px, calc(100vw - 2.5rem)); }
+  .nav-dropdown-menu a { font-size: 0.9rem; padding: 0.8rem 1.1rem; }
+}
+
 /* ---- Footer ---- */
 .site-footer {
   background: var(--ink);
