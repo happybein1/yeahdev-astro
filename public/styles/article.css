@@ -135,5 +135,8 @@ h2 a:hover { color: var(--accent) !important; }
 @media (max-width: 480px) {
   .comparison-table { font-size: 0.84rem; }
   .comparison-table th { padding: 0.6rem 0.5rem; letter-spacing: 0.06em; }
-  .comparison-table td { padding: 0.6rem 0.5rem; hyphens: auto; overflow-wrap: anywhere; }
+  .comparison-table td { padding: 0.6rem 0.5rem; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+}
+@media (max-width: 380px) {
+  .comparison-table { font-size: 0.8rem; }
 }

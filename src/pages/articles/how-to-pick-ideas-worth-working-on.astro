@@ -17,7 +17,7 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
         <div class="breadcrumb"><a href="/" data-i18n="nav.home">Home</a> / <a href="/#articles" data-i18n="nav.articles">Articles</a></div>
         <div class="article-meta">
           <span class="tag" data-i18n="tag.growth">Growth</span>
-          <span class="date" data-i18n="a10.meta">December 4, 2026 · 8 min read</span>
+          <span class="date" data-i18n="a10.meta">December 4, 2026 · 9 min read</span>
         </div>
         <h1 class="article-title" data-i18n-html="a10.title">Too Many Ideas?<br/><em>How to Pick the Ones Worth Working On</em></h1>
         <p class="article-lede" data-i18n="a10.lede">Most founders and teams have far more ideas than time. Writing a full plan for each one would take months. Here is a quick way to sort them, so you only spend real effort on the few that deserve it.</p>
@@ -137,11 +137,34 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
           <li><span class="feature-icon">→</span> <span>When a slice is finished, the result <strong>goes back to the funnel</strong>: the theme continues, changes or stops.</span></li>
           <li><span class="feature-icon">→</span> <span>Anything new goes through the <strong>three quick questions</strong> and lands in the right list.</span></li>
         </ul>
-        <p data-i18n="a10.p5i">No special software needed: one spreadsheet for the funnel (with a theme column and a status column), one short list per approved slice for the project plan, and whatever task app you already use for the to-dos.</p>
 
         <div class="callout callout--dark">
           <div class="callout-label" data-i18n="a10.label.sum5">In Short</div>
           <p data-i18n="a10.callout.sum5">To-dos are done, approved work is planned, and only real decisions go in the funnel. Small low-risk ideas take the fast lane, big projects are split into slices, and only the next slice of each big project competes with everything else.</p>
+        </div>
+
+        <h2 data-i18n-html="a10.h2.6"><span class="num">06</span> Which Tools to Use</h2>
+        <p data-i18n="a10.p6">You don't need special software. Use the tools you already have, and keep the three lists apart:</p>
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead><tr data-i18n-html="a10.table6.head"><th>Your situation</th><th>Idea funnel</th><th>Project plans</th><th>To-do list</th></tr></thead>
+            <tbody data-i18n-html="a10.table6.body">
+              <tr><td><strong>On your own or a small team</strong></td><td>One spreadsheet (Google Sheets or Excel)</td><td>One tab per approved slice, in the same file</td><td>Any task app, for example IntentFlow, Google Tasks or Microsoft To Do</td></tr>
+              <tr><td><strong>Company on Microsoft 365</strong></td><td>Excel file on SharePoint or Teams</td><td>Microsoft Planner</td><td>Microsoft To Do</td></tr>
+              <tr><td><strong>Company on Google Workspace</strong></td><td>Google Sheets in a shared drive</td><td>Google Sheets, or a shared Tasks list per project</td><td>Google Tasks</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p data-i18n="a10.p6b">Dedicated tools such as Notion, Trello, Asana or Jira are good, but with one or two people they mostly add setup and upkeep. Switch only when the spreadsheet starts to hurt:</p>
+        <ul class="feature-list" data-i18n-html="a10.list6">
+          <li><span class="feature-icon warn">!</span> <span>Several people edit the same plan every day and get in each other's way.</span></li>
+          <li><span class="feature-icon warn">!</span> <span>You need reminders, dependencies between tasks, or workload per person.</span></li>
+          <li><span class="feature-icon warn">!</span> <span>You run more than a handful of projects at once.</span></li>
+        </ul>
+
+        <div class="callout callout--green">
+          <div class="callout-label" data-i18n="a10.label.dl">Free Template</div>
+          <p data-i18n-html="a10.dl"><a href="/downloads/idea-funnel-template.xlsx" download><strong>Download the idea funnel template (.xlsx, 28 KB)</strong></a> — a ready-to-use spreadsheet with the funnel, the weights, a themes tab and an example project plan. The totals and the score per effort calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets.</p>
         </div>
 
         <IdeaToPlan step={1} position="end" />
