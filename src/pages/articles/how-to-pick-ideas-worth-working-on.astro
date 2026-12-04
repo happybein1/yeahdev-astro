@@ -17,7 +17,7 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
         <div class="breadcrumb"><a href="/" data-i18n="nav.home">Home</a> / <a href="/#articles" data-i18n="nav.articles">Articles</a></div>
         <div class="article-meta">
           <span class="tag" data-i18n="tag.growth">Growth</span>
-          <span class="date" data-i18n="a10.meta">December 4, 2026 · 4 min read</span>
+          <span class="date" data-i18n="a10.meta">December 4, 2026 · 5 min read</span>
         </div>
         <h1 class="article-title" data-i18n-html="a10.title">Too Many Ideas?<br/><em>How to Pick the Ones Worth Working On</em></h1>
         <p class="article-lede" data-i18n="a10.lede">Most founders and teams have far more ideas than time. Writing a full plan for each one would take months. Here is a quick way to sort them, so you only spend real effort on the few that deserve it.</p>
@@ -53,6 +53,31 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
           <div class="callout-label" data-i18n="a10.label.rule">Rule of Thumb</div>
           <p data-i18n="a10.rule">Rule of thumb for the weights: put the highest weight on what usually kills projects in your business. For a small software business that's often running out of time; for a manufacturer it's usually margin and risk.</p>
         </div>
+
+        <h2 data-i18n-html="a10.h2.4"><span class="num">04</span> Does It Work for Process Improvements?</h2>
+        <p data-i18n="a10.p4">Yes. A process improvement competes for the same people, budget and attention as a new product, so it belongs in the same funnel. The steps stay the same: one line per idea, a quick score, a one-page case (cost today, cost of the fix, payback time), a pilot on one line, team or shift, then a rollout plan instead of a business plan. Only the meaning of the questions shifts:</p>
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead><tr data-i18n-html="a10.table4.head"><th>Question</th><th>For a new product</th><th>For a process improvement</th></tr></thead>
+            <tbody data-i18n-html="a10.table4.body">
+              <tr><td><strong>Customer need</strong></td><td>Do customers want it?</td><td>How painful is the problem for the people affected: staff, other teams, customers who see delays or defects?</td></tr>
+              <tr><td><strong>Value</strong></td><td>Revenue and margin</td><td>Savings in hours, scrap, energy, rework or complaints, in euros per year</td></tr>
+              <tr><td><strong>Fit</strong></td><td>Uses what you already have</td><td>Can it be done in the current setup, without stopping production or replacing systems?</td></tr>
+              <tr><td><strong>Cost and time</strong></td><td>To test and launch</td><td>To pilot and roll out, including training</td></tr>
+              <tr><td><strong>Risk</strong></td><td>Market, technical, regulatory</td><td>Disruption to operations, quality or safety during the change, and people's resistance</td></tr>
+              <tr><td><strong>Strategic direction</strong></td><td>Same</td><td>Same</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout callout--blue">
+          <div class="callout-label" data-i18n="a10.label.example4">Example</div>
+          <p data-i18n="a10.callout.example4">The cable manufacturer wants to cut scrap on extrusion line 3 from 4% to 2%. The line uses 2,000 tonnes of copper per year, so that is 40 tonnes less scrap per year. If each tonne of scrap costs about €3,000 (the copper value lost after recycling, plus energy and machine time), the saving is about €120,000 per year. It scores high on value and fit, low on risk, and a pilot on one line is cheap — it may well rank above several new product ideas, which is exactly what the funnel should show.</p>
+        </div>
+        <p data-i18n="a10.p4b">One choice to make: one list or two?</p>
+        <ul class="feature-list" data-i18n-html="a10.list4">
+          <li><span class="feature-icon">1</span> <span><strong>One list</strong> when improvements and new products draw on the same people and budget — the usual case in small and mid-size companies.</span></li>
+          <li><span class="feature-icon">2</span> <span><strong>Two lists, each with its own budget,</strong> when a separate team, such as operations, owns the improvements.</span></li>
+        </ul>
 
         <IdeaToPlan step={1} position="end" />
 
