@@ -17,7 +17,7 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
         <div class="breadcrumb"><a href="/" data-i18n="nav.home">Home</a> / <a href="/#articles" data-i18n="nav.articles">Articles</a></div>
         <div class="article-meta">
           <span class="tag" data-i18n="tag.growth">Growth</span>
-          <span class="date" data-i18n="a10.meta">December 4, 2026 · 5 min read</span>
+          <span class="date" data-i18n="a10.meta">December 4, 2026 · 8 min read</span>
         </div>
         <h1 class="article-title" data-i18n-html="a10.title">Too Many Ideas?<br/><em>How to Pick the Ones Worth Working On</em></h1>
         <p class="article-lede" data-i18n="a10.lede">Most founders and teams have far more ideas than time. Writing a full plan for each one would take months. Here is a quick way to sort them, so you only spend real effort on the few that deserve it.</p>
@@ -78,6 +78,60 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
           <li><span class="feature-icon">1</span> <span><strong>One list</strong> when improvements and new products draw on the same people and budget — the usual case in small and mid-size companies.</span></li>
           <li><span class="feature-icon">2</span> <span><strong>Two lists, each with its own budget,</strong> when a separate team, such as operations, owns the improvements.</span></li>
         </ul>
+
+        <h2 data-i18n-html="a10.h2.5"><span class="num">05</span> Ideas, Tasks and Big Projects in One Funnel</h2>
+        <p data-i18n="a10.p5">Not everything you write down is an idea. The funnel is only for things where you still have to decide whether they are worth doing. So sort each new item first, into one of three places:</p>
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead><tr data-i18n-html="a10.table5a.head"><th>Where</th><th>What goes there</th><th>Example</th></tr></thead>
+            <tbody data-i18n-html="a10.table5a.body">
+              <tr><td><strong>To-do list</strong></td><td>Clear what to do, small, no real decision needed: do it or schedule it</td><td>"Create a slide on topic A in the master deck"</td></tr>
+              <tr><td><strong>Project plan</strong></td><td>Work inside something already approved</td><td>"Order test samples for the cable certification"</td></tr>
+              <tr><td><strong>Funnel</strong></td><td>Not sure it's worth it, and it would take real time, money or people</td><td>"Should we offer topic A as a new service?"</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p data-i18n="a10.p5b">Three quick questions, in this order:</p>
+        <ul class="feature-list" data-i18n-html="a10.list5a">
+          <li><span class="feature-icon">1</span> <span><strong>Is it part of something already approved?</strong> Then it goes in that project's plan.</span></li>
+          <li><span class="feature-icon">2</span> <span><strong>Is it clear and small, a day or two at most?</strong> Then it's a to-do: do it or schedule it, no scoring.</span></li>
+          <li><span class="feature-icon">3</span> <span><strong>Otherwise</strong>, if you're not sure it's worth the effort, it goes in the funnel.</span></li>
+        </ul>
+        <div class="callout callout--blue">
+          <div class="callout-label" data-i18n="a10.label.example5a">Example</div>
+          <p data-i18n="a10.callout.example5a">"Create a slide on topic A" is a to-do. But ask why you want that slide. If the real thought behind it is "we should push topic A with clients", that is the idea, and it goes in the funnel; the slide becomes a task inside it, or a quick to-do if it's cheap enough to do anyway. A useful sign: if scoring something feels silly, it's a to-do; if it keeps growing while you work on it, it's an idea or a big project.</p>
+        </div>
+
+        <p data-i18n="a10.p5c">Then give every idea in the funnel a rough size (set your own limits):</p>
+        <ul class="feature-list" data-i18n-html="a10.list5b">
+          <li><span class="feature-icon">S</span> <span><strong>Small:</strong> a few days or a small budget. If it's also low-risk, it takes the fast lane: someone owns it and does it, without scoring.</span></li>
+          <li><span class="feature-icon">M</span> <span><strong>Medium:</strong> a few weeks to three months. Scored as usual.</span></li>
+          <li><span class="feature-icon">L</span> <span><strong>Large:</strong> more than three months or a large investment. Split it into slices before scoring.</span></li>
+        </ul>
+
+        <p data-i18n-html="a10.p5d">A <strong>slice</strong> is not a task. A slice is a go / no-go step that delivers something useful on its own — you could stop after it without wasting the work — and a big project usually has only 2 to 4 of them. Tasks (order samples, update a datasheet, train operators) live in the project plan once a slice is approved, never in the funnel. Quick test: if you stopped right after this piece, would you have something useful or something learned? Yes: it's a slice. No: it's a task.</p>
+        <p data-i18n-html="a10.p5e">The big project stays in the list as a <strong>theme</strong>, and only its <strong>next slice</strong> is scored. The other slices wait, so a big project never takes more than one line in the funnel at a time:</p>
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead><tr data-i18n-html="a10.table5b.head"><th>Idea</th><th>Theme</th><th>Slice</th><th>Status</th></tr></thead>
+            <tbody data-i18n-html="a10.table5b.body">
+              <tr><td>Pilot delivery to one data-centre builder</td><td>Data-centre market</td><td>1 of ~4</td><td><strong>In the funnel</strong></td></tr>
+              <tr><td>Cut scrap on extrusion line 3</td><td>—</td><td>—</td><td><strong>In the funnel</strong></td></tr>
+              <tr><td>Certify one fire-resistant cable</td><td>Data-centre market</td><td>2 of ~4</td><td>Waiting</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p data-i18n="a10.p5f">Each theme gets a few lines of its own: the goal (for example "10% of revenue from data centres in five years"), the planned slices in order with what each should prove, what would make you stop, and what you've learned so far. Each slice's one-page case starts with its link: "Part of the data-centre theme, slice 2 of about 4. Slice 1 showed that…"</p>
+        <p data-i18n="a10.p5g">Score a slice on its own value. If it opens the door to the rest of the theme, show that under strategic direction — but don't add the whole theme's value to the slice, or big projects will crowd out everything else. And after each slice, review the theme:</p>
+        <ul class="feature-list" data-i18n-html="a10.list5e">
+          <li><span class="feature-icon">✓</span> <span><strong>Continue:</strong> the next slice goes into the funnel.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Change:</strong> re-plan the slices with what you've learned.</span></li>
+          <li><span class="feature-icon warn">!</span> <span><strong>Stop:</strong> close the theme and write down what you learned.</span></li>
+        </ul>
+        <div class="callout callout--dark">
+          <div class="callout-label" data-i18n="a10.label.sum5">In Short</div>
+          <p data-i18n="a10.callout.sum5">To-dos are done, approved work is planned, and only real decisions go in the funnel. Small low-risk ideas take the fast lane, big projects are split into slices, and only the next slice of each big project competes with everything else.</p>
+        </div>
 
         <IdeaToPlan step={1} position="end" />
 
