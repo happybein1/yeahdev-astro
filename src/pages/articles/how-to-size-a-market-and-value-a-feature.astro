@@ -1,0 +1,105 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  title="How to Size a Market (and Value a New Feature) When You Have No Data — YeahDev"
+  description="Market reports rarely fit a new idea. Count real customers from the bottom up, value a feature by what it changes in euros or hours, use ranges instead of one number, and test cheaply before you trust any estimate."
+  ogType="article"
+  articleDate="2026-12-04"
+  articleTag="Growth"
+>
+  <main class="article-main">
+    <div class="article-container">
+
+      <div class="article-header">
+        <div class="breadcrumb"><a href="/" data-i18n="nav.home">Home</a> / <a href="/#articles" data-i18n="nav.articles">Articles</a></div>
+        <div class="article-meta">
+          <span class="tag" data-i18n="tag.growth">Growth</span>
+          <span class="date" data-i18n="a9.meta">December 4, 2026 · 6 min read</span>
+        </div>
+        <h1 class="article-title" data-i18n-html="a9.title">
+          How to Size a Market<br/><em>(and Value a New Feature) When You Have No Data</em>
+        </h1>
+        <p class="article-lede" data-i18n="a9.lede">
+          "What's the market size?" and "Is this feature worth building?" are the two questions founders find hardest to answer honestly. Big reports rarely fit a new idea, and a single confident number is usually a guess in disguise. Here is a method that works with what you can actually count.
+        </p>
+        <div class="article-rule"></div>
+      </div>
+
+      <div class="article-body">
+
+        <h2 data-i18n-html="a9.h2.1"><span class="num">01</span> Why "1% of a Huge Market" Doesn't Work</h2>
+        <p data-i18n="a9.p1">The classic top-down approach takes a large industry figure and assumes you'll win a small slice of it. It sounds modest, but it says nothing about who your customers are, how you'll reach them, or why they'd pay. Readers — and you, six months later — can't check it. A bottom-up estimate is smaller, but every part of it can be tested.</p>
+
+        <h2 data-i18n-html="a9.h2.2"><span class="num">02</span> Size a Market From the Bottom Up</h2>
+        <ul class="feature-list" data-i18n-html="a9.list2">
+          <li><span class="feature-icon">1</span> <span><strong>Count the customers you can really reach.</strong> Not "small businesses", but "bakeries within 50 km" or "parents in our three partner schools". Public directories, business registers, national statistics offices, LinkedIn searches and Google Maps are often enough.</span></li>
+          <li><span class="feature-icon">2</span> <span><strong>Estimate how many would try it in year one.</strong> Use a cautious share, and say where it comes from: interviews, a similar product, a test.</span></li>
+          <li><span class="feature-icon">3</span> <span><strong>Multiply by a real price and frequency.</strong> A price you have actually quoted to someone, per month or per purchase.</span></li>
+        </ul>
+
+        <div class="callout callout--blue">
+          <div class="callout-label" data-i18n="a9.label.example1">Example</div>
+          <p data-i18n="a9.callout.example1">400 bakeries within reach × 10% who try it in the first year × €30 per month = €1,200 per month after one year. It is a small number, but you know exactly which part to improve: reach more bakeries, convince more of them, or charge more.</p>
+        </div>
+
+        <h2 data-i18n-html="a9.h2.3"><span class="num">03</span> Use Ranges, Not One Number</h2>
+        <p data-i18n="a9.p3">Every estimate should have three values: low, likely and high. Write down the assumptions behind each one in a short list. It keeps you honest, it shows a bank or partner that you know what you don't know, and it tells you which assumption matters most — the one where the range is widest is the one to test first.</p>
+
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead><tr data-i18n-html="a9.table3.head"><th>Assumption</th><th>Low</th><th>Likely</th><th>High</th></tr></thead>
+            <tbody data-i18n-html="a9.table3.body">
+              <tr><td>Bakeries within reach</td><td>300</td><td>400</td><td>500</td></tr>
+              <tr><td>Share who try it in year one</td><td>5%</td><td>10%</td><td>20%</td></tr>
+              <tr><td>Price per month</td><td>€20</td><td>€30</td><td>€40</td></tr>
+              <tr><td><strong>Revenue per month after one year</strong></td><td><strong>€300</strong></td><td><strong>€1,200</strong></td><td><strong>€4,000</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 data-i18n-html="a9.h2.4"><span class="num">04</span> Test Before You Trust It</h2>
+        <p data-i18n="a9.p4">A cheap test beats a long report. None of these take more than a week or two:</p>
+        <ul class="feature-list" data-i18n-html="a9.list4">
+          <li><span class="feature-icon">✓</span> <span><strong>A landing page with a price</strong> and a "join the waitlist" button. If 2 out of 500 visitors sign up (0.4%), you now have a real conversion rate to plan with.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Short interviews</strong> with 20 to 50 potential customers about the last time they had the problem — what they did and what it cost them.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>A pre-sale or deposit.</strong> People saying "I'd buy it" is weak evidence; people paying, even a small amount, is strong evidence.</span></li>
+        </ul>
+
+        <h2 data-i18n-html="a9.h2.5"><span class="num">05</span> Value a New Feature by What It Changes</h2>
+        <p data-i18n="a9.p5">The same logic works inside an existing product. Instead of "users will love it", ask three questions:</p>
+        <ul class="feature-list" data-i18n-html="a9.list5">
+          <li><span class="feature-icon">1</span> <span><strong>Who will use it, and how often?</strong> Count real signals: support emails asking for it, users stuck at that step, requests in feedback.</span></li>
+          <li><span class="feature-icon">2</span> <span><strong>What does it change for them?</strong> More people sign up or pay, fewer cancel, or people save time. Pick one, and put a number on it.</span></li>
+          <li><span class="feature-icon">3</span> <span><strong>What does it cost?</strong> The days to build it, plus the time to maintain and support it every month afterwards.</span></li>
+        </ul>
+
+        <div class="callout callout--blue">
+          <div class="callout-label" data-i18n="a9.label.example2">Two Quick Examples</div>
+          <p data-i18n="a9.callout.example2">Time saved: a feature saves 200 users 10 minutes per week each — about 33 hours per week in total. Cancellations: you have 1,000 paying customers at €10 per month, and the feature cuts cancellations from 5% to 4% per month. That keeps 10 more customers each month, roughly €100 more revenue per month, growing month after month. Now compare either figure with the days it takes to build.</p>
+        </div>
+
+        <h2 data-i18n-html="a9.h2.6"><span class="num">06</span> Test a Feature Before Building It</h2>
+        <ul class="feature-list" data-i18n-html="a9.list6">
+          <li><span class="feature-icon">✓</span> <span><strong>A "fake door":</strong> add the button or menu item, and when people tap it, show "Coming soon — want to be told when it's ready?". Count the taps.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Do it by hand first</strong> for 5 to 10 users. If nobody uses the manual version, the automatic one won't change that.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>A short trial</strong> with a small group for two weeks, then compare their usage, sign-ups or cancellations with everyone else.</span></li>
+        </ul>
+
+        <div class="callout callout--dark">
+          <div class="callout-label" data-i18n="a9.label.final">The Core Principle</div>
+          <p data-i18n="a9.callout.final">Count what you can, give a range instead of one number, write down your assumptions, and replace each one with real data as soon as you can test it. A small estimate you can check is worth more than a big one you can't.</p>
+        </div>
+
+        <p data-i18n-html="a9.p.related">This fits into a larger plan: see <a href="/articles/how-to-write-a-business-plan"><strong>How to Write a Business Plan (Start With One Page)</strong></a>.</p>
+
+      </div>
+
+      <div class="article-footer">
+        <a href="/" class="back-link" data-i18n="article.back">← Back to all articles</a>
+      </div>
+
+    </div>
+  </main>
+</Base>
