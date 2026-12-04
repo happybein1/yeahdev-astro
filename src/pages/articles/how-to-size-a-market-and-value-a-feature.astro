@@ -17,7 +17,7 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
         <div class="breadcrumb"><a href="/" data-i18n="nav.home">Home</a> / <a href="/#articles" data-i18n="nav.articles">Articles</a></div>
         <div class="article-meta">
           <span class="tag" data-i18n="tag.growth">Growth</span>
-          <span class="date" data-i18n="a9.meta">December 4, 2026 · 6 min read</span>
+          <span class="date" data-i18n="a9.meta">December 4, 2026 · 8 min read</span>
         </div>
         <h1 class="article-title" data-i18n-html="a9.title">
           How to Size a Market<br/><em>(and Value a New Feature) When You Have No Data</em>
@@ -89,6 +89,41 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
           <li><span class="feature-icon">✓</span> <span><strong>Do it by hand first</strong> for 5 to 10 users. If nobody uses the manual version, the automatic one won't change that.</span></li>
           <li><span class="feature-icon">✓</span> <span><strong>A short trial</strong> with a small group for two weeks, then compare their usage, sign-ups or cancellations with everyone else.</span></li>
         </ul>
+
+        <h2 data-i18n-html="a9.h2.7"><span class="num">07</span> When the Value Is Hard to Measure and the Feature Adds Risk</h2>
+        <p data-i18n="a9.p7">Sometimes you can't put a credible number on a feature, its effect will be slow or blurry, and it brings new risks. Don't try to prove the full value up front. Lower how much proof you need instead: make the decision smaller, reversible and measurable.</p>
+
+        <p data-i18n-html="a9.p7a"><strong>1. Say which kind of feature it is.</strong> Each kind needs a different level of proof:</p>
+        <ul class="feature-list" data-i18n-html="a9.list7a">
+          <li><span class="feature-icon">✓</span> <span><strong>Must-have:</strong> customers expect it, a competitor has it, or a rule requires it. Justify it by what you lose without it: deals, customers, compliance.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Improvement:</strong> it should make something measurably better — time, errors, cancellations. Justify it with numbers, even rough ones.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Bet:</strong> you believe in it but can't prove it yet. Justify only the cost of a small test, not the whole feature.</span></li>
+        </ul>
+
+        <p data-i18n-html="a9.p7b"><strong>2. Ask "what would have to be true?"</strong> Instead of guessing the value, work out the minimum it needs to achieve to pay off. For example: "It costs 20 days to build. It pays off if 5% of customers use it every week, or if it saves 2 support calls a day." Then ask whether that bar is plausible — a much easier question than "what is it worth?".</p>
+
+        <p data-i18n-html="a9.p7c"><strong>3. Measure with signals you can actually get.</strong> When the real effect (more sales over a year) is slow, pick early signals, and decide before launch which one you'll check, when, and what result means continue or stop:</p>
+        <ul class="feature-list" data-i18n-html="a9.list7c">
+          <li><span class="feature-icon">✓</span> <span><strong>Use:</strong> how many people try it, and how many come back to it.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Behaviour:</strong> fewer steps, fewer errors, fewer support questions on that topic.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Voice:</strong> what 5 to 10 users say after two weeks.</span></li>
+        </ul>
+
+        <p data-i18n-html="a9.p7d"><strong>4. Reduce the risk instead of justifying it.</strong></p>
+        <ul class="feature-list" data-i18n-html="a9.list7d">
+          <li><span class="feature-icon">✓</span> <span><strong>Make it reversible:</strong> an on/off switch, a pilot with a small group, the old way kept available for a while. A decision you can undo needs far less proof than one you can't.</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Time-box it:</strong> "six weeks, then we decide with the signals".</span></li>
+          <li><span class="feature-icon">✓</span> <span><strong>Name the two or three real risks,</strong> each with what you'll do about it and who watches it.</span></li>
+        </ul>
+
+        <p data-i18n-html="a9.p7e"><strong>5. Be strict only where it matters.</strong> Some risks can't be tested safely on customers: safety, data loss, legal exposure, anything that harms people if it goes wrong. There the rule flips: prove it in a controlled setting first (test bench, internal use, certification), then run a careful pilot.</p>
+
+        <div class="callout callout--blue">
+          <div class="callout-label" data-i18n="a9.label.example7">Two Examples</div>
+          <p data-i18n="a9.callout.example7">Software: an "offline mode" is hard to value. Call it a bet, ship it behind a switch to 10% of users for six weeks, and decide on two signals: how many use it, and whether "lost my work" complaints drop. Cable manufacturer: a new insulation material might open new markets, but a failure would be a safety issue. Lab tests and certification come first, then a pilot with one customer on a non-critical project — whatever the business case says.</p>
+        </div>
+
+        <p data-i18n="a9.p7f">In short: if you can't measure the value, shrink the decision until a small, safe test can measure it for you.</p>
 
         <div class="callout callout--dark">
           <div class="callout-label" data-i18n="a9.label.final">The Core Principle</div>
