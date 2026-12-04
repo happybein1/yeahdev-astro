@@ -9,7 +9,7 @@ const articles = [
     dateKey: 'a1.date',
     dateDefault: 'May 2026',
     titleKey: 'nav.article1',
-    titleDefault: 'Top 5 AI Explainer Tools of 2026 (Ranked by Real-World Utility)',
+    titleDefault: 'Top 5 AI Video Explainer Tools of 2026 (Ranked by Real-World Utility)',
     excerptKey: 'a1.excerpt',
     excerptDefault: 'The "Wild West" of free AI video has been settled. Most tools now use credits — here\'s how to get the most out of each, and which ones still offer genuine daily or weekly free usage.',
     live: true,
@@ -93,32 +93,6 @@ const articles = [
     live: true,
     featured: false,
   },
-  {
-    href: '#',
-    tagKey: 'tag.growth',
-    tagDefault: 'Growth',
-    dateKey: 'home.comingsoon',
-    dateDefault: 'Coming Soon',
-    titleKey: 'cs.title1',
-    titleDefault: 'How to Get Your First 100 Customers Without Paid Ads',
-    excerptKey: 'cs.excerpt1',
-    excerptDefault: 'The playbook used by bootstrapped founders who turned zero budget into real traction.',
-    live: false,
-    featured: false,
-  },
-  {
-    href: '#',
-    tagKey: 'tag.automation',
-    tagDefault: 'Automation',
-    dateKey: 'home.comingsoon',
-    dateDefault: 'Coming Soon',
-    titleKey: 'cs.title2',
-    titleDefault: 'Build a $5/Month Tech Stack That Scales to 10k Users',
-    excerptKey: 'cs.excerpt2',
-    excerptDefault: 'The exact tools and architecture to keep costs near zero while you validate your idea.',
-    live: false,
-    featured: false,
-  },
 ];
 ---
 
@@ -163,20 +137,6 @@ const articles = [
       ))}
     </div>
 
-    <section class="topics-section" id="topics">
-      <div class="section-label" data-i18n="home.topics">Topics We Cover</div>
-      <div class="topics-grid">
-        <div class="topic" data-i18n="topic.ai">🎬 AI Tools</div>
-        <div class="topic" data-i18n="topic.growth">🚀 Growth</div>
-        <div class="topic" data-i18n="topic.automation">⚙️ Automation</div>
-        <div class="topic" data-i18n="topic.marketing">💬 Marketing</div>
-        <div class="topic" data-i18n="topic.revenue">💰 Revenue</div>
-        <div class="topic" data-i18n="topic.building">🛠 Building</div>
-        <div class="topic" data-i18n="topic.analytics">📊 Analytics</div>
-        <div class="topic" data-i18n="topic.strategy">🧠 Strategy</div>
-      </div>
-    </section>
-
   </main>
 
 </Base>
@@ -213,8 +173,4 @@ const articles = [
   .read-more:hover { letter-spacing: 0.08em; }
   .read-more.muted { color: var(--ink-muted); pointer-events: none; }
 
-  .topics-section { padding: clamp(3rem, 6vw, 5rem) 0; }
-  .topics-grid { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
-  .topic { font-size: 0.9rem; font-weight: 500; padding: 0.55em 1.1em; border: 1.5px solid var(--line); border-radius: 100px; background: var(--white); color: var(--ink-soft); transition: all 0.2s; cursor: default; }
-  .topic:hover { border-color: var(--accent); color: var(--accent); background: #fff5f0; }
 </style>

@@ -9,7 +9,7 @@ export const translations = {
     "nav.about": "About",
 
     // Article dropdown
-    "nav.article1": "Top 5 AI Explainer Tools of 2026",
+    "nav.article1": "Top 5 AI Video Explainer Tools of 2026",
     "nav.article2": "High-Volume \"Low-Energy\" Video Guide",
     "nav.article3": "Beyond the Click: Brand Image Campaigns",
 
@@ -224,7 +224,7 @@ window.__yd_extra_en = {
 
   // Article 1 meta
   "a1.meta": "May 11, 2026 · 6 min read",
-  "a1.title": "Top 5 AI Explainer Tools of 2026<br/><em>(Ranked by Real-World Utility)</em>",
+  "a1.title": "Top 5 AI Video Explainer Tools of 2026<br/><em>(Ranked by Real-World Utility)</em>",
   "a1.intro": "As of May 2026, finding a truly free AI video tool requires knowing what to look for: <strong>Daily Refreshes</strong> (credits reset every day so you're never locked out) or <strong>Weekly Resets</strong> (a larger batch every Monday). Here are the top 5, ranked by utility for script-to-video creation.",
   "a1.h2.1": "<span class=\"num\">01</span> <a href=\"https://invideo.io\" target=\"_blank\" rel=\"noopener\">InVideo AI</a> — The Workhorse",
   "a1.p1": "<a href=\"https://invideo.io\" target=\"_blank\" rel=\"noopener\"><strong>InVideo AI</strong></a> remains the most reliable tool for turning a long script into a full video with stock footage, subtitles, and voiceovers automatically. You type a prompt like \"Make a 2-minute video about the history of Bitcoin,\" and it selects the clips, writes the script, and adds a voice.",
