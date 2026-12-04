@@ -130,3 +130,10 @@ h2 a:hover { color: var(--accent) !important; }
 .article-footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .back-link { font-family: var(--font-mono); font-size: 0.82rem; color: var(--ink-muted); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
 .back-link:hover { color: var(--accent); }
+
+/* v2.19: on phones, tighter table cells so 3-4 column tables (and long French words) fit without sideways scrolling */
+@media (max-width: 480px) {
+  .comparison-table { font-size: 0.84rem; }
+  .comparison-table th { padding: 0.6rem 0.5rem; letter-spacing: 0.06em; }
+  .comparison-table td { padding: 0.6rem 0.5rem; hyphens: auto; overflow-wrap: anywhere; }
+}

@@ -966,3 +966,31 @@ Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
   "a10.label.sum5": "En bref",
   "a10.callout.sum5": "Les tâches se font, le travail approuvé se planifie, et seules les vraies décisions vont dans l'entonnoir. Les petites idées peu risquées prennent la voie rapide, les grands projets sont découpés en tranches, et seule la prochaine tranche de chaque grand projet est en concurrence avec tout le reste."
 });
+
+// ── Article 10: three lists summary (v2.19) ──
+Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
+  "a10.p5h": "So you end up with three lists, each answering a different question:",
+  "a10.table5c.head": "<th>List</th><th>The question it answers</th><th>What's in it</th>",
+  "a10.table5c.body": "<tr><td><strong>Idea funnel</strong><br/><span class=\"review\">Reviewed: every 1–3 months</span></td><td>What should we work on?</td><td>Ideas, and the next slice of each big theme, with scores</td></tr><tr><td><strong>Project plan</strong><br/><span class=\"review\">Reviewed: every week or two</span></td><td>How do we deliver what we approved?</td><td>Tasks, owners and dates for each approved slice</td></tr><tr><td><strong>To-do list</strong><br/><span class=\"review\">Reviewed: every day</span></td><td>What do I do today or this week?</td><td>Small standalone to-dos, plus this week's tasks from the project plans</td></tr>",
+  "a10.list5f": "<li><span class=\"feature-icon\">→</span> <span>An idea <strong>leaves the funnel</strong> when it's approved; its slice gets a <strong>project plan</strong>.</span></li><li><span class=\"feature-icon\">→</span> <span>Each week, <strong>pull the next tasks</strong> from the project plans into your <strong>to-do list</strong>.</span></li><li><span class=\"feature-icon\">→</span> <span>When a slice is finished, the result <strong>goes back to the funnel</strong>: the theme continues, changes or stops.</span></li><li><span class=\"feature-icon\">→</span> <span>Anything new goes through the <strong>three quick questions</strong> and lands in the right list.</span></li>",
+  "a10.p5i": "No special software needed: one spreadsheet for the funnel (with a theme column and a status column), one short list per approved slice for the project plan, and whatever task app you already use for the to-dos."
+});
+
+Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
+  "a10.p5h": "Vous vous retrouvez donc avec trois listes, chacune répondant à une question différente :",
+  "a10.table5c.head": "<th>Liste</th><th>La question à laquelle elle répond</th><th>Ce qu'elle contient</th>",
+  "a10.table5c.body": "<tr><td><strong>Entonnoir d'idées</strong><br/><span class=\"review\">Revue : tous les 1 à 3 mois</span></td><td>Sur quoi devrions-nous travailler ?</td><td>Les idées, et la prochaine tranche de chaque grand thème, avec leurs notes</td></tr><tr><td><strong>Plan de projet</strong><br/><span class=\"review\">Revue : toutes les une ou deux semaines</span></td><td>Comment livrer ce que nous avons approuvé ?</td><td>Les tâches, responsables et dates de chaque tranche approuvée</td></tr><tr><td><strong>Liste de tâches</strong><br/><span class=\"review\">Revue : tous les jours</span></td><td>Que fais-je aujourd'hui ou cette semaine ?</td><td>Les petites tâches isolées, plus les tâches de la semaine tirées des plans de projet</td></tr>",
+  "a10.list5f": "<li><span class=\"feature-icon\">→</span> <span>Une idée <strong>sort de l'entonnoir</strong> quand elle est approuvée ; sa tranche reçoit un <strong>plan de projet</strong>.</span></li><li><span class=\"feature-icon\">→</span> <span>Chaque semaine, <strong>tirez les prochaines tâches</strong> des plans de projet vers votre <strong>liste de tâches</strong>.</span></li><li><span class=\"feature-icon\">→</span> <span>Quand une tranche est terminée, le résultat <strong>revient dans l'entonnoir</strong> : le thème continue, change ou s'arrête.</span></li><li><span class=\"feature-icon\">→</span> <span>Tout ce qui est nouveau passe par les <strong>trois questions rapides</strong> et atterrit dans la bonne liste.</span></li>",
+  "a10.p5i": "Pas besoin de logiciel spécial : un tableur pour l'entonnoir (avec une colonne thème et une colonne statut), une courte liste par tranche approuvée pour le plan de projet, et l'application de tâches que vous utilisez déjà pour le reste."
+});
+
+// ── Article 10: theme table in 3 columns so it fits a phone (v2.19) ──
+Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
+  "a10.table5b.head": "<th>Idea</th><th>Theme · slice</th><th>Status</th>",
+  "a10.table5b.body": "<tr><td>Pilot delivery to one data-centre builder</td><td>Data-centre market · 1 of ~4</td><td><strong>In the funnel</strong></td></tr><tr><td>Cut scrap on extrusion line 3</td><td>—</td><td><strong>In the funnel</strong></td></tr><tr><td>Certify one fire-resistant cable</td><td>Data-centre market · 2 of ~4</td><td>Waiting</td></tr>"
+});
+
+Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
+  "a10.table5b.head": "<th>Idée</th><th>Thème · tranche</th><th>Statut</th>",
+  "a10.table5b.body": "<tr><td>Livraison pilote à un constructeur de centres de données</td><td>Centres de données · 1 sur ~4</td><td><strong>Dans l'entonnoir</strong></td></tr><tr><td>Réduire les rebuts de la ligne d'extrusion 3</td><td>—</td><td><strong>Dans l'entonnoir</strong></td></tr><tr><td>Certifier un câble résistant au feu</td><td>Centres de données · 2 sur ~4</td><td>En attente</td></tr>"
+});

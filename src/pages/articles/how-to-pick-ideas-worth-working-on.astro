@@ -113,12 +113,8 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
         <p data-i18n-html="a10.p5e">The big project stays in the list as a <strong>theme</strong>, and only its <strong>next slice</strong> is scored. The other slices wait, so a big project never takes more than one line in the funnel at a time:</p>
         <div class="table-wrap">
           <table class="comparison-table">
-            <thead><tr data-i18n-html="a10.table5b.head"><th>Idea</th><th>Theme</th><th>Slice</th><th>Status</th></tr></thead>
-            <tbody data-i18n-html="a10.table5b.body">
-              <tr><td>Pilot delivery to one data-centre builder</td><td>Data-centre market</td><td>1 of ~4</td><td><strong>In the funnel</strong></td></tr>
-              <tr><td>Cut scrap on extrusion line 3</td><td>—</td><td>—</td><td><strong>In the funnel</strong></td></tr>
-              <tr><td>Certify one fire-resistant cable</td><td>Data-centre market</td><td>2 of ~4</td><td>Waiting</td></tr>
-            </tbody>
+            <thead><tr data-i18n-html="a10.table5b.head"><th>Idea</th><th>Theme · slice</th><th>Status</th></tr></thead>
+            <tbody data-i18n-html="a10.table5b.body"><tr><td>Pilot delivery to one data-centre builder</td><td>Data-centre market · 1 of ~4</td><td><strong>In the funnel</strong></td></tr><tr><td>Cut scrap on extrusion line 3</td><td>—</td><td><strong>In the funnel</strong></td></tr><tr><td>Certify one fire-resistant cable</td><td>Data-centre market · 2 of ~4</td><td>Waiting</td></tr></tbody>
           </table>
         </div>
         <p data-i18n="a10.p5f">Each theme gets a few lines of its own: the goal (for example "10% of revenue from data centres in five years"), the planned slices in order with what each should prove, what would make you stop, and what you've learned so far. Each slice's one-page case starts with its link: "Part of the data-centre theme, slice 2 of about 4. Slice 1 showed that…"</p>
@@ -128,6 +124,21 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
           <li><span class="feature-icon">✓</span> <span><strong>Change:</strong> re-plan the slices with what you've learned.</span></li>
           <li><span class="feature-icon warn">!</span> <span><strong>Stop:</strong> close the theme and write down what you learned.</span></li>
         </ul>
+        <p data-i18n="a10.p5h">So you end up with three lists, each answering a different question:</p>
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead><tr data-i18n-html="a10.table5c.head"><th>List</th><th>The question it answers</th><th>What's in it</th></tr></thead><tbody data-i18n-html="a10.table5c.body"><tr><td><strong>Idea funnel</strong><br/><span class="review">Reviewed: every 1–3 months</span></td><td>What should we work on?</td><td>Ideas, and the next slice of each big theme, with scores</td></tr><tr><td><strong>Project plan</strong><br/><span class="review">Reviewed: every week or two</span></td><td>How do we deliver what we approved?</td><td>Tasks, owners and dates for each approved slice</td></tr><tr><td><strong>To-do list</strong><br/><span class="review">Reviewed: every day</span></td><td>What do I do today or this week?</td><td>Small standalone to-dos, plus this week's tasks from the project plans</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="feature-list" data-i18n-html="a10.list5f">
+          <li><span class="feature-icon">→</span> <span>An idea <strong>leaves the funnel</strong> when it's approved; its slice gets a <strong>project plan</strong>.</span></li>
+          <li><span class="feature-icon">→</span> <span>Each week, <strong>pull the next tasks</strong> from the project plans into your <strong>to-do list</strong>.</span></li>
+          <li><span class="feature-icon">→</span> <span>When a slice is finished, the result <strong>goes back to the funnel</strong>: the theme continues, changes or stops.</span></li>
+          <li><span class="feature-icon">→</span> <span>Anything new goes through the <strong>three quick questions</strong> and lands in the right list.</span></li>
+        </ul>
+        <p data-i18n="a10.p5i">No special software needed: one spreadsheet for the funnel (with a theme column and a status column), one short list per approved slice for the project plan, and whatever task app you already use for the to-dos.</p>
+
         <div class="callout callout--dark">
           <div class="callout-label" data-i18n="a10.label.sum5">In Short</div>
           <p data-i18n="a10.callout.sum5">To-dos are done, approved work is planned, and only real decisions go in the funnel. Small low-risk ideas take the fast lane, big projects are split into slices, and only the next slice of each big project competes with everything else.</p>
@@ -144,3 +155,7 @@ import IdeaToPlan from '../../components/IdeaToPlan.astro';
     </div>
   </main>
 </Base>
+
+<style>
+  .review { font-size: 0.78rem; color: var(--ink-muted); font-weight: 400; }
+</style>
