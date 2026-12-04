@@ -998,12 +998,12 @@ Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
 // ── Article 10: downloadable template (v2.20) ──
 Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
   "a10.label.dl": "Free Template",
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 80 KB)</strong></a> — a ready-to-use spreadsheet with the funnel, the weights, a themes tab and an example project plan. The totals and the score per effort calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 83 KB)</strong></a> — a ready-to-use spreadsheet with the funnel, the weights, a themes tab and an example project plan. The totals and the score per effort calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
 });
 
 Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
   "a10.label.dl": "Modèle gratuit",
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 80 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec l'entonnoir, les poids, un onglet thèmes et un exemple de plan de projet. Les totaux et la note par effort se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 83 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec l'entonnoir, les poids, un onglet thèmes et un exemple de plan de projet. Les totaux et la note par effort se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
 });
 
 // ── Article 10: which tools section (v2.20) ──
@@ -1029,11 +1029,11 @@ Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
 
 // ── Article 10: template with plans per type of work (v2.21) ──
 Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 80 KB)</strong></a> — a ready-to-use spreadsheet with the funnel, the weights, a themes tab and one plans tab per type of work. The totals, the score per effort and each approved idea's progress calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 83 KB)</strong></a> — a ready-to-use spreadsheet with the funnel, the weights, a themes tab and one plans tab per type of work. The totals, the score per effort and each approved idea's progress calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
 });
 
 Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 80 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec l'entonnoir, les poids, un onglet thèmes et un onglet de plans par type de travail. Les totaux, la note par effort et l'avancement de chaque idée approuvée se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 83 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec l'entonnoir, les poids, un onglet thèmes et un onglet de plans par type de travail. Les totaux, la note par effort et l'avancement de chaque idée approuvée se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
 });
 
 // ── Article 9: hard-to-measure features section (v2.22) ──
@@ -1073,18 +1073,18 @@ Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
 
 // ── Article 10: template with a definitions tab (v2.23) ──
 Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 80 KB)</strong></a> — a ready-to-use spreadsheet with the funnel, the weights, a themes tab, one plans tab per type of work, and a definitions tab that says what counts as an idea, a theme, a slice, a task or a to-do. The totals, the score per effort and each approved idea's progress calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 83 KB)</strong></a> — a ready-to-use spreadsheet with the funnel, the weights, a themes tab, one plans tab per type of work, and a definitions tab that says what counts as an idea, a theme, a slice, a task or a to-do. The totals, the score per effort and each approved idea's progress calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
 });
 
 Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 80 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec l'entonnoir, les poids, un onglet thèmes, un onglet de plans par type de travail, et un onglet de définitions qui précise ce qui compte comme idée, thème, tranche, tâche ou petite tâche. Les totaux, la note par effort et l'avancement de chaque idée approuvée se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 83 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec l'entonnoir, les poids, un onglet thèmes, un onglet de plans par type de travail, et un onglet de définitions qui précise ce qui compte comme idée, thème, tranche, tâche ou petite tâche. Les totaux, la note par effort et l'avancement de chaque idée approuvée se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
 });
 
 // ── Article 10: guide tab = how to use + definitions (v2.24) ──
 Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 80 KB)</strong></a> — a ready-to-use spreadsheet with a guide tab (how to use it, and what counts as an idea, a theme, a slice, a task or a to-do), the funnel, the weights, a themes tab and one plans tab per type of work. The totals, the score per effort and each approved idea's progress calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Download the idea funnel template (.xlsx, 83 KB)</strong></a> — a ready-to-use spreadsheet with a guide tab (how to use it, and what counts as an idea, a theme, a slice, a task or a to-do), the funnel, the weights, a themes tab and one plans tab per type of work. The totals, the score per effort and each approved idea's progress calculate themselves. Opens in Excel, or upload it to Google Drive and open it with Google Sheets."
 });
 
 Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
-  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 80 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec un onglet guide (mode d'emploi, et ce qui compte comme idée, thème, tranche, tâche ou petite tâche), l'entonnoir, les poids, un onglet thèmes et un onglet de plans par type de travail. Les totaux, la note par effort et l'avancement de chaque idée approuvée se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
+  "a10.dl": "<a href=\"/downloads/idea-funnel-template.xlsx\" download><strong>Télécharger le modèle d'entonnoir d'idées (.xlsx, 83 Ko, en anglais)</strong></a> — un tableur prêt à l'emploi avec un onglet guide (mode d'emploi, et ce qui compte comme idée, thème, tranche, tâche ou petite tâche), l'entonnoir, les poids, un onglet thèmes et un onglet de plans par type de travail. Les totaux, la note par effort et l'avancement de chaque idée approuvée se calculent tout seuls. S'ouvre dans Excel, ou importez-le dans Google Drive et ouvrez-le avec Google Sheets."
 });
