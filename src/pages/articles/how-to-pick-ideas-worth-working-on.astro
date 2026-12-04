@@ -1,0 +1,67 @@
+---
+import Base from '../../layouts/Base.astro';
+import IdeaToPlan from '../../components/IdeaToPlan.astro';
+---
+
+<Base
+  title="Too Many Ideas? How to Pick the Ones Worth Working On — YeahDev"
+  description="Step 1 of From Idea to Plan: a quick funnel and six scoring questions that work for any business, with weights you set yourself, so you only write plans for the ideas that deserve one."
+  ogType="article"
+  articleDate="2026-12-04"
+  articleTag="Growth"
+>
+  <main class="article-main">
+    <div class="article-container">
+
+      <div class="article-header">
+        <div class="breadcrumb"><a href="/" data-i18n="nav.home">Home</a> / <a href="/#articles" data-i18n="nav.articles">Articles</a></div>
+        <div class="article-meta">
+          <span class="tag" data-i18n="tag.growth">Growth</span>
+          <span class="date" data-i18n="a10.meta">December 4, 2026 · 4 min read</span>
+        </div>
+        <h1 class="article-title" data-i18n-html="a10.title">Too Many Ideas?<br/><em>How to Pick the Ones Worth Working On</em></h1>
+        <p class="article-lede" data-i18n="a10.lede">Most founders and teams have far more ideas than time. Writing a full plan for each one would take months. Here is a quick way to sort them, so you only spend real effort on the few that deserve it.</p>
+        <div class="article-rule"></div>
+      </div>
+
+      <IdeaToPlan step={1} />
+
+      <div class="article-body">
+
+        <h2 data-i18n-html="a10.h2.1"><span class="num">01</span> Use a Funnel</h2>
+        <p data-i18n="a10.p1">If you have dozens or hundreds of ideas, don't write a plan for each one. Spend more effort on an idea only as it earns it:</p>
+        <ul class="feature-list" data-i18n-html="a10.list1"><li><span class="feature-icon">1</span> <span><strong>One line per idea (all of them, about 1 minute each):</strong> who it's for, what problem it solves, how it could make money.</span></li><li><span class="feature-icon">2</span> <span><strong>A quick score (all of them, about 5 minutes each):</strong> see the criteria below, then sort the list. Most ideas stop here, and that's the point.</span></li><li><span class="feature-icon">3</span> <span><strong>A one-page case (only the top 3 to 5).</strong></span></li><li><span class="feature-icon">4</span> <span><strong>A small, cheap test (only the best 1 or 2):</strong> interviews, a landing page, a prototype, a pilot with one customer.</span></li><li><span class="feature-icon">5</span> <span><strong>A full business plan (only the idea you commit to).</strong> Repeat the funnel every few months: new ideas come in and old scores change.</span></li></ul>
+
+        <h2 data-i18n-html="a10.h2.2"><span class="num">02</span> Score Every Idea on Six Questions</h2>
+        <p data-i18n="a10.p2">Score each idea from 1 to 5 on six questions that work for any business:</p>
+        <ul class="feature-list" data-i18n-html="a10.list2"><li><span class="feature-icon">✓</span> <span><strong>Customer need:</strong> how strongly do customers want it, and what's the evidence (requests, lost deals, complaints)?</span></li><li><span class="feature-icon">✓</span> <span><strong>Value:</strong> how much revenue, margin or savings it could bring per year.</span></li><li><span class="feature-icon">✓</span> <span><strong>Fit:</strong> does it use what you already have — equipment, skills, sales channels, customers, certifications?</span></li><li><span class="feature-icon">✓</span> <span><strong>Cost and time:</strong> what it takes to test and launch (5 = cheap and fast).</span></li><li><span class="feature-icon">✓</span> <span><strong>Risk:</strong> technical, regulatory, safety, or depending on a single customer (5 = low risk).</span></li><li><span class="feature-icon">✓</span> <span><strong>Strategic direction:</strong> does it move you where you want to go?</span></li></ul>
+
+        <h2 data-i18n-html="a10.h2.3"><span class="num">03</span> Weight the Questions for Your Business</h2>
+        <p data-i18n="a10.p3">Then give each question a weight that fits your business, and multiply. The same six questions, weighted differently:</p>
+        <div class="table-wrap">
+          <table class="comparison-table">
+            <thead><tr data-i18n-html="a10.table3.head"><th>Criterion</th><th>Small software business</th><th>Cable manufacturer</th></tr></thead>
+            <tbody data-i18n-html="a10.table3.body"><tr><td><strong>Customer need</strong></td><td>×2</td><td>×2</td></tr><tr><td><strong>Value</strong></td><td>×1</td><td>×3 — margins and volumes decide everything</td></tr><tr><td><strong>Fit</strong></td><td>×2</td><td>×2 — existing lines and certifications</td></tr><tr><td><strong>Cost and time</strong></td><td>×3 — must test cheaply</td><td>×2 — machines and certification take months</td></tr><tr><td><strong>Risk</strong></td><td>×1</td><td>×3 — safety standards, liability, raw material prices</td></tr><tr><td><strong>Strategic direction</strong></td><td>×1</td><td>×1</td></tr></tbody>
+          </table>
+        </div>
+        <div class="callout callout--blue">
+          <div class="callout-label" data-i18n="a10.label.example3">Example</div>
+          <p data-i18n="a10.callout.example3">At the cable manufacturer, "fire-resistant cable for data centres" may score high on need, value and direction, but low on cost and risk because it needs new certification. "Recycling our own copper offcuts" may score high on fit and value with little risk. The weighted total makes that trade-off visible, and everyone can see why one idea ranks above another.</p>
+        </div>
+
+        <div class="callout callout--dark">
+          <div class="callout-label" data-i18n="a10.label.rule">Rule of Thumb</div>
+          <p data-i18n="a10.rule">Rule of thumb for the weights: put the highest weight on what usually kills projects in your business. For a small software business that's often running out of time; for a manufacturer it's usually margin and risk.</p>
+        </div>
+
+        <IdeaToPlan step={1} position="end" />
+
+      </div>
+
+      <div class="article-footer">
+        <a href="/" class="back-link" data-i18n="article.back">← Back to all articles</a>
+      </div>
+
+    </div>
+  </main>
+</Base>

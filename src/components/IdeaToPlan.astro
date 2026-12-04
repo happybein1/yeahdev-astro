@@ -1,0 +1,48 @@
+---
+// v2.17: the "From Idea to Plan" series (3 articles). `step` = the current article (1, 2 or 3).
+// position "top": the 3-step box under the article header; "end": a "Next step" link at the end.
+interface Props { step: 1 | 2 | 3; position?: 'top' | 'end'; }
+const { step, position = 'top' } = Astro.props;
+const steps = [
+  { n: 1, href: '/articles/how-to-pick-ideas-worth-working-on', key: 'series.s1', label: 'Pick your ideas' },
+  { n: 2, href: '/articles/how-to-size-a-market-and-value-a-feature', key: 'series.s2', label: 'Size the market' },
+  { n: 3, href: '/articles/how-to-write-a-business-plan', key: 'series.s3', label: 'Write the plan' },
+];
+const next = steps.find(s => s.n === step + 1);
+---
+{position === 'top' ? (
+  <nav class="series-box" aria-label="From Idea to Plan">
+    <div class="series-label" data-i18n="series.label">From Idea to Plan</div>
+    <ol class="series-steps">
+      {steps.map(s => (
+        <li class={s.n === step ? 'on' : ''}>
+          <span class="series-num">{s.n}</span>
+          {s.n === step
+            ? <span class="series-name" aria-current="step" data-i18n={s.key}>{s.label}</span>
+            : <a class="series-name" href={s.href} data-i18n={s.key}>{s.label}</a>}
+        </li>
+      ))}
+    </ol>
+  </nav>
+) : next ? (
+  <a class="series-next" href={next.href}>
+    <span class="series-next-label"><span data-i18n="series.next">Next step</span>{" · "}{next.n}</span>
+    <span class="series-next-name"><span data-i18n={next.key}>{next.label}</span> →</span>
+  </a>
+) : null}
+
+<style>
+  .series-box { background: var(--paper-off); border: 1px solid var(--line); border-radius: 6px; padding: 0.9rem 1.1rem 1rem; margin: 0 0 2.25rem; }
+  .series-label { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 0.6rem; }
+  .series-steps { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
+  .series-steps li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; }
+  .series-num { font-family: var(--font-mono); font-size: 0.72rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); color: var(--ink-muted); background: var(--white); flex-shrink: 0; }
+  .series-steps li.on .series-num { background: var(--accent); border-color: var(--accent); color: var(--white); }
+  .series-steps li.on .series-name { font-weight: 500; color: var(--ink); }
+  .series-steps a.series-name { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); }
+  .series-steps a.series-name:hover { color: var(--accent); text-decoration-color: var(--accent); }
+  .series-next { display: flex; flex-direction: column; gap: 0.2rem; margin-top: 2.5rem; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; background: var(--white); text-decoration: none; color: var(--ink); transition: background 0.2s; }
+  .series-next:hover { background: var(--paper-off); }
+  .series-next-label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+  .series-next-name { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; }
+</style>

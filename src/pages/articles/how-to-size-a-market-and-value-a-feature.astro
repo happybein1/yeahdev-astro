@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import IdeaToPlan from '../../components/IdeaToPlan.astro';
 ---
 
 <Base
@@ -26,6 +27,8 @@ import Base from '../../layouts/Base.astro';
         </p>
         <div class="article-rule"></div>
       </div>
+
+      <IdeaToPlan step={2} />
 
       <div class="article-body">
 
@@ -93,6 +96,9 @@ import Base from '../../layouts/Base.astro';
         </div>
 
         <p data-i18n-html="a9.p.related">This fits into a larger plan: see <a href="/articles/how-to-write-a-business-plan"><strong>How to Write a Business Plan (Start With One Page)</strong></a>.</p>
+
+
+        <IdeaToPlan step={2} position="end" />
 
       </div>
 

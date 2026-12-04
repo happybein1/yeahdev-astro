@@ -3,6 +3,20 @@ import Base from '../layouts/Base.astro';
 
 const articles = [
   {
+    href: '/articles/how-to-pick-ideas-worth-working-on',
+    tagKey: 'tag.growth',
+    tagDefault: 'Growth',
+    dateKey: 'a10.date',
+    dateDefault: 'December 2026',
+    titleKey: 'a10.card.title',
+    titleDefault: "Too Many Ideas? How to Pick the Ones Worth Working On",
+    excerptKey: 'a10.card.excerpt',
+    excerptDefault: "A quick funnel and six scoring questions that work for any business, from software to cable manufacturing, so you only write plans for the ideas that deserve one.",
+    step: 1,
+    live: true,
+    featured: true,
+  },
+  {
     href: '/articles/how-to-size-a-market-and-value-a-feature',
     tagKey: 'tag.growth',
     tagDefault: 'Growth',
@@ -12,8 +26,9 @@ const articles = [
     titleDefault: "How to Size a Market (and Value a New Feature) When You Have No Data",
     excerptKey: 'a9.card.excerpt',
     excerptDefault: "Market reports rarely fit a new idea. Count real customers from the bottom up, value a feature by what it changes, use ranges, and test cheaply before you trust any number.",
+    step: 2,
     live: true,
-    featured: true,
+    featured: false,
   },
   {
     href: '/articles/how-to-write-a-business-plan',
@@ -25,6 +40,7 @@ const articles = [
     titleDefault: 'How to Write a Business Plan (Start With One Page)',
     excerptKey: 'a8.card.excerpt',
     excerptDefault: "A business plan people actually read: one page first, then the customer, the offer, how you'll sell, the numbers and the risks. With a checklist and the common mistakes.",
+    step: 3,
     live: true,
     featured: false,
   },
@@ -150,6 +166,7 @@ const articles = [
           <div class="card-meta">
             <span class="tag" data-i18n={a.tagKey}>{a.tagDefault}</span>
             <span class="date" data-i18n={a.dateKey}>{a.dateDefault}</span>
+            {a.step && <span class="series-tag" data-i18n={`series.card${a.step}`}>From Idea to Plan · Step {a.step}</span>}
           </div>
           <h2 class="card-title">
             {a.live ? <a href={a.href} data-i18n={a.titleKey}>{a.titleDefault}</a> : <span data-i18n={a.titleKey}>{a.titleDefault}</span>}
@@ -190,7 +207,8 @@ const articles = [
   .card--placeholder { opacity: 0.7; }
   @media (max-width: 700px) { .card--featured { grid-column: span 1; } }
 
-  .card-meta { display: flex; align-items: center; gap: 0.75rem; }
+  .card-meta { display: flex; align-items: center; gap: 0.4rem 0.75rem; flex-wrap: wrap; }
+  .series-tag { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.04em; color: var(--accent); }
   .card-title { font-family: var(--font-display); font-size: clamp(1.15rem, 1.8vw, 1.45rem); font-weight: 700; line-height: 1.25; margin-top: 0.25rem; }
   .card-title a { color: var(--ink); text-decoration: none; }
   .card-title a:hover { text-decoration: underline; text-underline-offset: 3px; }
