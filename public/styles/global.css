@@ -25,6 +25,7 @@
 }
 
 html { scroll-behavior: smooth; }
+h2[id] { scroll-margin-top: 90px; } /* v2.27: anchor links land below the sticky header */
 
 body {
   background: var(--paper);
