@@ -16,6 +16,10 @@ The site is bilingual (English / French), static, and intentionally lean. No ads
 
 ## Published Articles
 
+- [A European Electrolyser Programme for Green Ammonia](https://yeahdev.com/articles/green-ammonia-electrolyser-programme): Policy proposal (Netherlands and EU): about 18 GW of Dutch electrolysers for winter storage and green fertiliser, a public ammonia company ordering standard plants, a joint European order book, costs per tonne of ammonia by electricity buy limit, timeline and payback.
+
+- [Use the Dutch Power Surplus](https://yeahdev.com/articles/use-the-dutch-power-surplus): Policy proposal (Netherlands): four changes to grid rules and tariffs so electrolysers, electric boilers, batteries and electric cars use power that is now switched off, with 2025 hourly data on how much flexible demand is needed.
+
 - [Top 5 AI Explainer Tools of 2026 (Ranked by Real-World Utility)](https://yeahdev.com/articles/best-free-ai-video-tools-2026): Reviews InVideo AI, Kling AI 3.0, Visla, Sora 2, and Lumen5 — comparing their free tiers, credit reset models, and best use cases for script-to-video production.
 
 - [The 2026 High-Volume "Low-Energy" Video Guide](https://yeahdev.com/articles/high-volume-low-energy-video-guide-2026): A modular, fully-free production stack using ElevenLabs for voiceover, TurboScribe for SRT/transcription, Pexels/Mixkit/Coverr for 4K stock footage, and CapCut Desktop or Clipchamp (recommended alternative, no hidden Pro traps) for watermark-free editing — designed for unlimited monthly output.

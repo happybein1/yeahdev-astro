@@ -1139,3 +1139,28 @@ Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
   "a10.list7c": "<li><span class=\"feature-icon\">1</span> <span><strong>Traduisez l'idée en argent.</strong> Son coût plus le temps des personnes, à un tarif journalier approximatif. Celui ou celle qui peut signer ce montant l'approuve.</span></li><li><span class=\"feature-icon\">2</span> <span><strong>Quand ce n'est pas une question d'argent,</strong> par exemple une idée bon marché qui touche plusieurs services, c'est le manager le plus proche au-dessus de toutes les personnes concernées qui décide.</span></li><li><span class=\"feature-icon\">3</span> <span><strong>Prévoyez un délai.</strong> Pas de décision en deux cycles, et l'idée monte automatiquement d'un niveau : un responsable flou accélère les choses au lieu de les bloquer.</span></li><li><span class=\"feature-icon\">4</span> <span><strong>Notez chaque décision.</strong> Au bout de quelques mois, ce registre de qui a décidé quoi devient la carte des approbations que l'organisation n'a jamais eue.</span></li>",
   "a10.p7e": "Une idée à l'intérieur d'un plan approuvé est aussi évaluée, mais par le responsable du plan. Approuver un plan lui donne une enveloppe : l'objectif, le budget et le délai approuvés. Une idée qui sert cet objectif, est payée sur ce budget et n'ajoute pas de vrai risque est notée rapidement et décidée par le responsable du plan. Une idée qui change l'objectif, ajoute un vrai risque, ou fait dépasser le budget approuvé plus une marge (par exemple 10 %) repasse par la porte, au niveau de DoA du nouveau total, pas de l'idée seule. Sinon, les grands plans grossissent à coups de petits ajouts que personne n'a approuvés dans leur ensemble."
 });
+
+// ── Articles 11 and 12: energy proposals moved from happybein.com (v2.34). The articles are in English only. ──
+Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
+  "tag.energy": "Energy",
+  "nav.article11": "Use the Dutch Power Surplus",
+  "nav.article12": "Green Ammonia: an Electrolyser Programme",
+  "a11.date": "November 2026",
+  "a11.card.title": "Use the Dutch Power Surplus",
+  "a11.card.excerpt": "In sunny and windy hours the Dutch grid throws power away. Four changes to grid rules and tariffs let electrolysers, electric boilers, batteries and electric cars use it, starting in 2027.",
+  "a12.date": "December 2026",
+  "a12.card.title": "A European Electrolyser Programme for Green Ammonia",
+  "a12.card.excerpt": "Winter storage and green fertiliser need about 18 GW of Dutch electrolysers. A public programme with standard, repeated orders and a European order book can bring their price down, as offshore wind did. With a cost calculator.",
+});
+
+Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
+  "tag.energy": "Énergie",
+  "nav.article11": "Utiliser le surplus d'électricité néerlandais (EN)",
+  "nav.article12": "Ammoniac vert : un programme d'électrolyseurs (EN)",
+  "a11.date": "Novembre 2026",
+  "a11.card.title": "Utiliser le surplus d'électricité néerlandais (article en anglais)",
+  "a11.card.excerpt": "Quand il y a du soleil et du vent, le réseau néerlandais jette de l'électricité. Quatre changements des règles et tarifs du réseau permettent aux électrolyseurs, chaudières électriques, batteries et voitures électriques de l'utiliser, dès 2027.",
+  "a12.date": "Décembre 2026",
+  "a12.card.title": "Un programme européen d'électrolyseurs pour l'ammoniac vert (article en anglais)",
+  "a12.card.excerpt": "Le stockage pour l'hiver et les engrais verts demandent environ 18 GW d'électrolyseurs aux Pays-Bas. Un programme public de commandes standard et répétées, avec un carnet de commandes européen, peut faire baisser leur prix, comme pour l'éolien en mer. Avec un calculateur de coûts.",
+});

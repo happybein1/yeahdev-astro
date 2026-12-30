@@ -104,4 +104,16 @@
     </news:news>
   </url>
 
+  <url>
+    <loc>https://yeahdev.com/articles/green-ammonia-electrolyser-programme</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+
+  <url>
+    <loc>https://yeahdev.com/articles/use-the-dutch-power-surplus</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+
 </urlset>
