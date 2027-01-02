@@ -1,11 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 // Moved from happybein.com/ammonia/ on 30 Dec 2026 (owner: "move the ammonia article to yeahdev website", "Move both"). English only.
+// Rewritten 2 Jan 2027 (owner "ok"): plan numbers from the comprehensive 3-weather-year model, business case without politics.
 ---
 
 <Base
-  title="A European Electrolyser Programme for Green Ammonia — YeahDev"
-  description="Winter storage and green fertiliser need about 18 GW of Dutch electrolysers. A public programme with standard orders and a European order book can make them affordable."
+  title="Green Ammonia as a Winter Reserve: the Plan and the Business Case — YeahDev"
+  description="A fully renewable Netherlands, all energy included, costs about €1,340 per person per year against about €1,630 today. Ammonia in tanks is its winter reserve, and it can start as a business once electrolysers cost about €1,000 per kW."
   ogType="article"
   articleDate="2026-12-02"
   articleTag="Energy"
@@ -17,70 +18,127 @@ import Base from '../../layouts/Base.astro';
         <div class="breadcrumb"><a href="/" data-i18n="nav.home">Home</a> / <a href="/#articles" data-i18n="nav.articles">Articles</a></div>
         <div class="article-meta">
           <span class="tag" data-i18n="tag.energy">Energy</span>
-          <span class="date">December 2, 2026 · 12 min read</span>
+          <span class="date">Updated January 2, 2027 · 14 min read</span>
         </div>
-        <p class="en-eyebrow">Policy proposal · Netherlands and EU · 30 November 2026</p>
-        <h1 class="article-title">A European electrolyser programme for green ammonia</h1>
-        <p class="article-lede">Winter storage and green fertiliser need about 18 GW of electrolysers in the Netherlands alone. Today they are too expensive. A public programme with standard, repeated orders, joined by a European order book, can bring their price down as offshore wind did.</p>
+        <p class="en-eyebrow">Proposal · Netherlands and EU · first published 2 December 2026, rewritten 2 January 2027</p>
+        <h1 class="article-title">Green ammonia as a winter reserve: the plan and the business case</h1>
+        <p class="article-lede">A fully renewable Netherlands, all energy included, costs less than today's energy. Its winter reserve is ammonia in ordinary tanks, which works in any country. It can start as a business, without waiting for politics, once electrolysers cost about €1,000 per kW installed, half of today's European price.</p>
         <div class="article-rule"></div>
       </div>
 
       <div class="article-body">
 <ul class="summary">
-    <li><b>Problem</b><span>A fully renewable Dutch energy system needs about 18 GW of electrolysers making hydrogen and ammonia, to store energy for winter and to replace the 1.5–2 million tonnes of fossil ammonia made each year for fertiliser. Less than 0.1 GW runs today. Electrolysers cost about $2,300 per kW in Europe (IEA), so green ammonia costs about €1,190 per tonne of ammonia, against about €950 per tonne for grey ammonia at today's gas price and about €470 at a normal gas price.</span></li>
-    <li><b>Proposal</b><span>A public ammonia company, for example under Gasunie, that builds electrolysers and ammonia plants in standard, repeated orders, joined by a European order book, to bring electrolyser prices down as offshore wind did.</span></li>
-    <li><b>Numbers</b><span>A first 1 GW plant buying power below about 9 ct per kWh of electricity runs about 4,100 hours a year and makes green ammonia at about €1,190 per tonne; around 2030, about €1,030. Until electrolysers are much cheaper, the gap to grey ammonia needs support of about €30–300 million a year per GW, depending on the gas price.</span></li>
-    <li><b>Ask</b><span>1 GW of electrolysers by 2030, 5–8 GW by 2035 and about 18 GW by 2040–2045 (about €30 billion of investment over 15 years), a carbon contract for difference for the price gap, and in Brussels a joint European order book for electrolysers.</span></li>
+    <li><b>Problem</b><span>Solar and wind can supply most Dutch energy, but winter brings weeks with little sun and wind, just when heating needs the most energy. Batteries cover day and night, not a season. Less than 0.1 GW of electrolysers runs in the Netherlands today, and in Europe they cost about €2,000–3,000 per kW installed.</span></li>
+    <li><b>Plan</b><span>Turn surplus power into ammonia and keep it in tanks for winter. Our hour-by-hour model of all Dutch energy, with three very different weather years and no salt caverns, needs about 23 GW of electrolysers running about 5,200 hours a year and tanks for 5 million tonnes of ammonia.</span></li>
+    <li><b>Numbers</b><span>About 7.9 ct per kWh of energy delivered on average, or about €1,340 per person per year, against about €1,630 per person today for the same energy (2025 prices). Green ammonia costs about €600 per tonne in that system.</span></li>
+    <li><b>Business case</b><span>Once the full CO₂ price applies (free allowances end 2026–2034), ammonia from gas costs about €575–650 per tonne. Green ammonia matches it when electrolysers cost about €1,000 per kW installed; at €650 per kW, a realistic goal for the mid-2030s, it costs about €520 per tonne, and at €300 per kW, the stretch goal, under €500.</span></li>
+    <li><b>Ask</b><span>Start at existing ammonia plants, where only the electrolyser is new; sell to energy-hungry firms on long-term fixed-price contracts, which protect them from gas price swings; and in Brussels, a joint European order book and an open design competition for a cheap, modular electrolyser.</span></li>
   </ul>
-  <p class="note">The cheap, short-term measures for today's surplus power are in the companion proposal, <a href="/articles/use-the-dutch-power-surplus">Use the Dutch power surplus</a>.</p>
-  <p class="note">How much ammonia would the Netherlands need to store to get through a dark, windless week? Try it in the mini app <a href="https://energy.yeahdev.com/">Ammonia storage</a>.</p>
+  <p class="note">The cheap, short-term measures for today's surplus power are in the companion proposal, <a href="/articles/use-the-dutch-power-surplus">Use the Dutch power surplus</a>. How much ammonia would the Netherlands need for a dark, windless week? Try it in the mini app <a href="https://energy.yeahdev.com/">Ammonia storage</a>.</p>
 
-  <h2><span class="num">00</span> Why it is needed</h2>
-  <p><strong>Batteries cannot store for winter.</strong> Solar and wind can supply most Dutch electricity, but dark, calm weeks in winter need energy stored for months. Hydrogen, and ammonia made from it, keep for months, can be stored in tanks and burned in converted power stations. A fully renewable Dutch energy system needs about 18 GW of electrolysers for this and for industry.</p>
-  <p><strong>Fertiliser is the first market.</strong> The Netherlands makes 1.5–2 million tonnes of ammonia a year for fertiliser from natural gas. Green ammonia can replace it in the same plants, such as Yara Sluiskil in Zeeland, without changing what farmers buy.</p>
-  <p><strong>Electrolysers are the bottleneck.</strong> The process is simple, but the plant around it is not: power electronics, water treatment, gas cleaning, safety systems and engineering make up most of the cost, and almost every European plant is still a one-off. The same alkaline technology costs about $600–1,200 per kW installed in China, against $2,000–2,600 in Europe (IEA). The difference is volume, standard designs and a mature supply chain, not physics.</p>
+  <figure class="en-video">
+    <figcaption>Watch the 8-minute explainer</figcaption>
+    <video controls preload="none" playsinline poster="https://audio.happybein.com/yeahdev/ammonia-plan.en.jpg" width="1920" height="1080"><source src="https://audio.happybein.com/yeahdev/ammonia-plan.en.mp4" type="video/mp4"></video>
+  </figure>
 
-  <h2><span class="num">01</span> What already exists</h2>
+  <h2><span class="num">00</span> Why ammonia</h2>
+  <p><strong>Winter needs energy stored for months.</strong> On sunny days solar panels make far more than the country uses, prices fall to zero and panels are switched off. In winter homes and buildings need heating, so energy use peaks when the sun is weakest, and a cold week without wind can leave the country short for days. Batteries move energy from day to night, not from summer to winter.</p>
+  <p><strong>Ammonia keeps for months in simple tanks.</strong> Electrolysers split water into hydrogen with cheap power; the hydrogen is joined with nitrogen from the air to make ammonia, a liquid kept in cooled tanks of 30,000–50,000 tonnes. In winter it is burned in converted power stations, whose heat can warm homes, or turned back into hydrogen for industry.</p>
+  <p><strong>It works anywhere.</strong> Hydrogen in salt caverns is cheaper to store but only where there are salt layers, and it is a risky bet at this scale. Tanks can stand at any port or industrial site. The world already makes about 180 million tonnes of ammonia a year, mostly for fertiliser, and ships, ports and safety rules for it exist today.</p>
+
+  <h2><span class="num">01</span> The full picture: a fully renewable Netherlands</h2>
+  <p>We built an hour-by-hour model of the whole Dutch energy system. It picks the cheapest mix of solar, wind, batteries, electrolysers, ammonia tanks and power stations that covers every hour of three real weather years, including the cold, calm year 2010. It counts all the energy the country uses except international shipping and aviation and plastics feedstock: homes and offices with heat pumps, cars and trucks that charge when power is cheap, industry and its steam, steel made with hydrogen, greenhouses, fertiliser and domestic shipping. That is about 305 TWh of energy a year.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>What the cheapest system builds</th><th>Size</th></tr></thead>
+    <tbody>
+      <tr><td>Solar</td><td>200 GW</td></tr>
+      <tr><td>Wind on land · at sea</td><td>15 GW · 45 GW</td></tr>
+      <tr><td>Batteries, for day and night</td><td>300 GWh</td></tr>
+      <tr><td>Electrolysers</td><td>23 GW, about 5,200 hours a year</td></tr>
+      <tr><td>Ammonia made · in tanks</td><td>about 9 million tonnes a year · 5 million tonnes</td></tr>
+      <tr><td>Salt caverns</td><td>none</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Cost</th><th>Per year</th><th>Per person per year</th><th>Per kWh of energy delivered</th></tr></thead>
+    <tbody>
+      <tr class="pick"><td>Fully renewable, our model (3 weather years)</td><td>about €24 billion</td><td>about €1,340</td><td>about 7.9 ct</td></tr>
+      <tr><td>Today, same energy, 2025 prices (rough estimate)</td><td>about €29 billion</td><td>about €1,630</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <h3 class="sub-heading">From today's prices to the plan</h3>
+  <p>What has to get cheaper? Each step below is a model run with 2025 weather, in euros per person per year; the last step adds the reserve for bad weather years.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Step</th><th>Per person per year</th><th>Change</th></tr></thead>
+    <tbody>
+      <tr><td>At today's prices (solar €700, wind on land €1,500, at sea €3,500 per kW; batteries €250 per kWh; electrolysers €2,000 per kW; 5% above inflation)</td><td>about €2,270</td><td></td></tr>
+      <tr><td>Cheaper solar and wind (€450, €1,200 and €2,500 per kW)</td><td>about €1,790</td><td>−€480</td></tr>
+      <tr><td>Electrolysers at €1,000 per kW</td><td>about €1,630</td><td>−€160</td></tr>
+      <tr><td>Batteries at €80 per kWh, lasting 20 years</td><td>about €1,460</td><td>−€170</td></tr>
+      <tr><td>Cheaper money, 3% above inflation</td><td>about €1,240</td><td>−€220</td></tr>
+      <tr class="pick"><td>Reserve for bad weather years: the plan (3 weather years)</td><td>about €1,340</td><td>+€100</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">At today's prices a fully renewable system would cost about 40% more than today's bill (about €1,630 per person); cheaper solar, wind and electrolysers bring it level, and cheaper batteries and money make it cheaper. Electrolysers at €650 or €300 per kW save another €40–90 per person, but bring green ammonia down to about €520 or €470 per tonne. Today's prices are our own estimates.</p>
+  <ul>
+    <li><strong>A low price that stays low.</strong> Most of the cost is paid once, when panels, turbines and plants are built, not for fuel bought every day. Energy suppliers can therefore offer fixed prices for 10–20 years, which gas and oil cannot. A low and predictable energy price draws industry and investment back to Europe, a gain on top of the yearly saving.</li>
+    <li><strong>About a fifth cheaper than today,</strong> and far more stable: no gas or oil bought abroad, so no price shocks from it. With 2025 weather alone it costs about €22 billion a year; the extra for bad years is the bigger ammonia reserve, filled in good years and drawn down in a bad one.</li>
+    <li><strong>Costs are in today's euros, with interest at 3% above inflation.</strong> Interest and inflation largely cancel out over a plant's life, so a real rate is the right one. At 5% above inflation and with today's battery prices, the system costs about €28 billion a year, still a little below today.</li>
+    <li><strong>Cheap batteries help the ammonia plants.</strong> At about €80 per kWh over 20 years, the model builds 300 GWh of batteries, which also feed the electrolysers through the night: they run about 5,100 hours a year instead of about 4,800.</li>
+    <li><strong>Solar is capped at 200 GW, our own assumption,</strong> not a sourced limit; the model would build up to it. Capped at 120 GW, it builds more wind at sea and costs about 3% more.</li>
+  </ul>
+
+  <h2><span class="num">02</span> What already exists</h2>
   <p>Europe already supports hydrogen and ammonia, but no scheme orders electrolysers at scale or ties them to surplus power:</p>
   <ul>
     <li><strong>Plants being built.</strong> Shell's Holland Hydrogen 1 in Rotterdam (200 MW of electrolysers, about 60 tonnes of hydrogen a day for its Pernis refinery) starts in late 2026 or 2027. In 2025 the Dutch OWE subsidy gave about €700 million to 11 more projects, about 602 MW in total, to run by 2030. Each project buys its own 5–200 MW, so electrolyser prices stay high.</li>
     <li><strong>The European Hydrogen Bank</strong> pays a fixed bonus per kg of hydrogen produced. Its third auction (May 2026) awarded about €1.09 billion to nine projects at €0.44–3.49 per kg of hydrogen; by December 2026 only five projects had signed their grants.</li>
-    <li><strong>H2Global (Germany)</strong> is the closest model to this proposal: a public intermediary buys green ammonia on 10-year contracts and resells it, with the state paying the gap. It buys imports. Its first contract, from Egypt, is about €1,000 per tonne of ammonia delivered.</li>
+    <li><strong>H2Global (Germany)</strong> buys green ammonia on 10-year contracts and resells it, with the state paying the gap. Its first contract, imports from Egypt, is about €1,000 per tonne of ammonia delivered.</li>
     <li><strong>Cancellations.</strong> Several green ammonia projects have stopped, including Iberdrola's 137 MW plant in Portugal (November 2026) and a 240 MW project in Norway that could not get a grid connection before 2033.</li>
   </ul>
-  <p><strong>What this proposal adds:</strong> a joint, repeated order book that brings electrolyser prices down for all of Europe, and plants that use the surplus power and store energy for winter at home. On price alone, imported green ammonia (about €1,000 per tonne of ammonia) is no dearer than a Dutch plant today (about €1,190 per tonne) or around 2030 (about €1,030 per tonne). The case for building at home rests on cheaper electrolysers, using the surplus, and a winter energy reserve of our own.</p>
+  <p><strong>What this proposal adds:</strong> a path where the first plants pay their own way, and where electrolysers become cheap enough for the same plants and tanks to become the country's winter reserve.</p>
 
-  <h2><span class="num">02</span> The proposal</h2>
-  <h3 class="sub-heading">A public ammonia company</h3>
-  <p>A public company, for example a subsidiary of Gasunie (which already builds the Dutch hydrogen network), builds electrolysers and ammonia plants at congested grid points, existing ammonia sites and offshore wind landing points. Its main job is to make electrolysers cheaper. It follows four rules:</p>
-  <ol class="rules">
-    <li><strong>It orders in standard, repeated batches</strong> across the whole programme, so manufacturers can build factories and standardise. Offshore wind became cheap this way.</li>
-    <li><strong>It buys all electricity offered below its buy limit,</strong> about 9 ct per kWh of electricity while plants are expensive. An expensive plant must run about half the year to repay itself, so at this limit it also buys ordinary power, not only surplus.</li>
-    <li><strong>It lowers the limit as plants get cheaper,</strong> towards 3–5 ct per kWh once electrolysers cost below about $1,000 per kW, so that it then runs mainly on surplus power.</li>
-    <li><strong>It sells ammonia at the market price,</strong> first to Dutch fertiliser makers. A carbon contract for difference covers the gap between its cost and the market price.</li>
-  </ol>
-  <h3 class="sub-heading">Three stages</h3>
+  <h2><span class="num">03</span> The business case, without waiting for politics</h2>
+  <p>The case rests on one thing: selling ammonia to industry at a price that beats ammonia made from gas. It does not depend on a national decision about nuclear power; a nuclear plant runs flat out day and night, so on sunny days it adds to the surplus, and a flexible buyer of surplus power helps either way.</p>
+  <h3 class="sub-heading">What ammonia from gas will cost</h3>
+  <p>Ammonia made from gas costs about €425 per tonne today at a normal gas price, but each tonne releases about 2 tonnes of CO₂. Between 2026 and 2034 the free CO₂ allowances for ammonia end, and imports pay the same price at the border (CBAM). With the full CO₂ price, ammonia from gas costs about <strong>€575–650 per tonne</strong>, more whenever gas prices spike.</p>
+  <h3 class="sub-heading">What green ammonia costs</h3>
   <div class="tbl"><table>
-    <thead><tr><th>Stage</th><th>Electrolysers running</th><th>By</th><th>Electricity used per year</th><th>Green ammonia per year</th><th>Investment</th></tr></thead>
+    <thead><tr><th>Per tonne of ammonia</th><th>Cost</th></tr></thead>
     <tbody>
-      <tr><td>1. Prove it</td><td>1 GW</td><td>2030</td><td>about 3.9 TWh</td><td>about 420,000 tonnes (about a quarter of Dutch fertiliser ammonia)</td><td>about €2.3–2.5 billion</td></tr>
-      <tr><td>2. Replace fossil fertiliser ammonia</td><td>5–8 GW</td><td>2035</td><td>about 15–20 TWh</td><td>about 1.6–2.1 million tonnes</td><td>about €7–13 billion more</td></tr>
-      <tr><td>3. Winter storage</td><td>about 18 GW</td><td>2040–2045</td><td>about 40 TWh</td><td>about 4 million tonnes, partly stored for winter power</td><td>about €17–23 billion more</td></tr>
+      <tr><td>Power: about 10 MWh at about 3 ct per kWh</td><td>about €300</td></tr>
+      <tr><td>Ammonia unit, hydrogen buffer, tanks and running costs</td><td>about €100</td></tr>
+      <tr><td>Room left for the electrolyser, to land at about €600</td><td>about €200</td></tr>
     </tbody>
   </table></div>
-  <p>Building costs about €2.3–2.5 billion per GW today and about €1.7–1.9 billion per GW around 2030 (IEA projection), including the ammonia unit and hydrogen buffer. The first stage takes until about 2030: a law to set up the company and EU state-aid approval (2027, approval usually takes 1–2 years), sites, permits and grid connections (2027–2028), and construction (2028–2030).</p>
-  <h3 class="sub-heading">A joint European order book</h3>
-  <p>18 GW over 15 years is small for an industry. Prices fall most when several countries order the same standard designs together. Europe already has electrolyser factories, built with EU support, but too few orders to run them at scale. The Netherlands should propose that several countries commit together, through the EU Hydrogen Bank, to buying standard electrolyser designs over 10–15 years, in tenders open to all makers within the EU's existing limits on Chinese stacks. Guaranteed demand is what lets makers invest in mass production; factory subsidies without orders leave factories idle.</p>
-  <p>Buying cheap Chinese electrolysers instead saves less than it seems: installed in Europe they cost about $1,500–2,400 per kW (IEA), and Europe would repeat its solar-panel experience of depending on a single supplier.</p>
-  <h3 class="sub-heading">Later: a European minimum price</h3>
-  <p>Once electrolysers are cheap and the programme is large, its demand can put a floor under the power price in surplus hours. Because the Dutch price is set together with Germany and Belgium, a floor of 7 ct per kWh needs about 20–35 GW of flexible demand across the three countries (see the <a href="/articles/use-the-dutch-power-surplus">companion proposal</a>). The lasting solution is a European minimum price for renewable electricity, held by public buyers in each country.</p>
-
+  <p>In the full system model, green ammonia costs about €600 per tonne: as cheap as ammonia from gas with the full CO₂ price, and safe from gas price shocks.</p>
+  <h3 class="sub-heading">The electrolyser price decides</h3>
+  <ul>
+    <li><strong>Needed:</strong> about €800–1,100 per kW installed for a plant running 3,000–4,000 hours a year at 5% interest; more room at the 5,000 hours a year the full system reaches.</li>
+    <li><strong>Today:</strong> about €2,000–3,000 per kW installed in Europe; Chinese machines about €700–800 per kW. The process is simple; power electronics, water treatment, gas cleaning, safety and one-off engineering make up most of the cost.</li>
+    <li><strong>The plan needs about €1,000 per kW installed,</strong> half of today's European price: green ammonia then costs about €600 per tonne in the full system.</li>
+    <li><strong>Realistic goal: about €650 per kW</strong> by the mid-2030s, once machines are made in series, as solar panels and batteries fell about 90% in ten years. Green ammonia then costs about €520 per tonne.</li>
+    <li><strong>Stretch goal: about €300 per kW,</strong> a factory-built module. Green ammonia would cost under €500 per tonne, clearly cheaper than ammonia from gas.</li>
+  </ul>
+  <h3 class="sub-heading">Who pays, besides the ammonia buyers</h3>
+  <ul>
+    <li><strong>EU law creates buyers:</strong> 42% of the hydrogen used in industry must be renewable by 2030, and 60% by 2035.</li>
+    <li><strong>Grid services:</strong> the plant can be paid to switch on when the grid is overloaded with solar, and to switch off when it is short.</li>
+    <li><strong>Heat:</strong> electrolysers and ammonia units give off heat at about 60–80 °C, worth selling to district heating, greenhouses and swimming pools.</li>
+  </ul>
+  <h3 class="sub-heading">Who invests first: firms that need a stable price</h3>
+  <p>Green ammonia's cost is mostly the plant, paid once, and power bought when it is cheap; it does not move with the gas price. Ammonia from gas does: about €470 per tonne at a normal gas price, about €950 at the high gas prices of 2026. In 2022 several European ammonia plants shut down for months because gas was too dear. For a firm that uses a lot of energy, a fixed price of about €600 per tonne for 15–20 years is worth money in itself, like insurance.</p>
+  <ul>
+    <li><strong>Who:</strong> fertiliser makers, chemical companies, steel makers, greenhouse growers and ports, who today carry the gas price risk on their own books.</li>
+    <li><strong>How:</strong> a long-term contract at a fixed price for part of the output, as companies already sign with wind and solar farms, or a share in the plant itself. The contract is what lets the plant borrow cheaply.</li>
+    <li><strong>Why now:</strong> the free CO₂ allowances end by 2034 and the EU's renewable hydrogen rule applies from 2030, so a contract signed now fixes a price before both bite.</li>
+  </ul>
 
 <section class="en-band" aria-labelledby="calc-h">
   <div>
-    <span class="eyebrow">The numbers · hour-by-hour model, real Dutch prices 2025</span>
-    <h2 id="calc-h"><span class="num">03</span> Pick a buy limit</h2>
-    <p>Each tonne of ammonia takes about 10,000 kWh of electricity. Its cost depends on the plant's price, how many hours a year it runs, and the price paid for power. A higher limit buys more hours but pays more per kWh. The model covers a 1 GW plant with its ammonia unit, hydrogen buffer, its own effect on prices and 95% availability.</p>
+    <span class="eyebrow">Today's market · hour-by-hour model, real Dutch prices 2025</span>
+    <h2 id="calc-h"><span class="num">04</span> Why it does not pay yet: today's European plant</h2>
+    <p>At today's European electrolyser prices, a plant has to run most of the year to repay itself, so it buys ordinary power, not only surplus. The model covers a 1 GW plant with its ammonia unit, hydrogen buffer, its own effect on prices and 95% availability, buying all power below a chosen limit. Each tonne of ammonia takes about 10,000 kWh of electricity.</p>
     <div class="chips" role="group" aria-label="Buy limit in ct per kWh of electricity" id="chips"></div>
     <div class="readout" aria-live="polite">
       <div><div class="n" id="r-hours"></div><div class="l">running hours a year</div></div>
@@ -98,66 +156,61 @@ import Base from '../../layouts/Base.astro';
       <thead><tr><th>Buy limit</th><th>Running hours a year</th><th>Cost per tonne of ammonia, today's plant</th><th>Cost per tonne of ammonia, 2030s plant</th></tr></thead>
       <tbody></tbody>
     </table></div>
-    <p class="note">Grey ammonia costs about €950 per tonne at today's gas price (about €90 per MWh of gas) and about €470 per tonne at a normal gas price (about €35 per MWh of gas), CO₂ included.</p>
+    <p class="note">This calculator uses 5% interest and IEA prices ($2,300 per kW today, $1,600 per kW around 2030). Grey ammonia: about €950 per tonne at today's gas price (about €90 per MWh of gas) and about €470 per tonne at a normal gas price (about €35 per MWh of gas), with today's partly free CO₂ allowances.</p>
   </div>
 </section>
 
-
   <ul>
-    <li><strong>The cheapest choice today is a limit of about 9 ct per kWh,</strong> at about €1,190 per tonne of ammonia. About 56% of that repays the plant; electricity is about €530 per tonne. Lower limits leave the expensive plant idle too often.</li>
-    <li><strong>Around 2030,</strong> with electrolysers at the IEA's projected $1,600 per kW, a tonne costs about €1,030.</li>
-    <li><strong>Free power alone does not work:</strong> buying only at 0 ct per kWh or less gives about 360 running hours a year, and a tonne would cost about €8,800.</li>
-    <li><strong>Batteries do not help the plant:</strong> storing power for it costs about 10 ct per kWh of electricity delivered. Batteries are better used for daily swings (see the <a href="/articles/use-the-dutch-power-surplus">companion proposal</a>).</li>
+    <li><strong>Today's plant lands at about €1,190 per tonne</strong> at a limit of about 9 ct per kWh; about 56% of that repays the plant. That is why the first projects need subsidies, and why the electrolyser price, not the idea, is the gap.</li>
+    <li><strong>Free power alone does not work:</strong> buying only at 0 ct per kWh or less gives about 360 running hours a year, and a tonne would cost about €8,800. A cheap plant can wait for cheap hours; an expensive one cannot.</li>
+    <li><strong>Batteries:</strong> at today's prices, storing power for the plant costs about 10 ct per kWh. At about €80 per kWh of battery over 20 years, it falls to about 2 ct, and batteries start to lengthen the plant's running hours, as in the full model.</li>
   </ul>
 
   <h3 class="sub-heading">Plant design</h3>
-  <p>The electrolyser can follow the price hour by hour, but the ammonia synthesis cannot: it runs best steadily, above about 20–30% of its capacity. So the electrolysers are built larger than the ammonia unit, with a hydrogen buffer between them:</p>
+  <p>The electrolyser can follow the price hour by hour, but the ammonia synthesis runs best steadily, above about 20–30% of its capacity. So the electrolysers are built larger than the ammonia unit, with a hydrogen buffer between them:</p>
   <ul>
-    <li><strong>Ammonia unit about half the electrolyser capacity,</strong> running about half the year and pausing in long expensive spells.</li>
-    <li><strong>Hydrogen buffer of about 100–200 tonnes of hydrogen per GW of electrolysers,</strong> about one sunny day's surplus, in pressure tanks at any industrial site or in the pipes of Gasunie's hydrogen network. In the hour-by-hour model it turns 94–100% of the hydrogen into ammonia; no salt cavern or special location is needed.</li>
-    <li><strong>Hydrogen stored at about the pressure the ammonia synthesis uses</strong> (150–250 bar), so it is compressed once, in cheap hours, and that energy is used by the process.</li>
-    <li><strong>Large pressurised alkaline electrolysers,</strong> the cheapest type, without scarce metals. At about 4,000 running hours a year their stacks should last 15–20 years.</li>
+    <li><strong>Ammonia unit about half to two thirds of the electrolyser capacity,</strong> pausing in long expensive spells. In the full model it runs at about 60% of its capacity over the year.</li>
+    <li><strong>Hydrogen buffer of about 100–200 tonnes of hydrogen per GW of electrolysers,</strong> about one sunny day's surplus, in pressure tanks at any industrial site or in the pipes of Gasunie's hydrogen network. No salt cavern or special location is needed.</li>
+    <li><strong>Hydrogen stored at about the pressure the ammonia synthesis uses</strong> (150–250 bar), so it is compressed once, in cheap hours.</li>
+    <li><strong>Large pressurised alkaline electrolysers,</strong> the cheapest type, without scarce metals. At 4,000–5,000 running hours a year their stacks should last 15–20 years.</li>
   </ul>
-  <p>The costs per tonne above include the ammonia unit and the buffer.</p>
 
-  <h2><span class="num">04</span> Does it pay back?</h2>
-  <p>Not from ammonia sales alone, yet. The company sells at the market price, set by grey ammonia made from gas, so it covers its costs only when gas is expensive:</p>
+  <h2><span class="num">05</span> The plan, step by step</h2>
   <div class="tbl"><table>
-    <thead><tr><th>Plant (9 ct per kWh limit)</th><th>Cost per tonne of ammonia</th><th>Pays back when gas costs more than</th></tr></thead>
+    <thead><tr><th>Step</th><th>Electrolysers</th><th>By</th><th>What it does</th></tr></thead>
     <tbody>
-      <tr><td>Today's plant ($2,300 per kW)</td><td>about €1,190</td><td>about €117 per MWh of gas</td></tr>
-      <tr><td>2030s plant ($1,600 per kW)</td><td>about €1,030</td><td>about €99 per MWh of gas</td></tr>
+      <tr><td>1. First plants</td><td>0.5–1 GW</td><td>2030</td><td>At existing ammonia plants such as Yara Sluiskil in Zeeland or Chemelot in Limburg, where the ammonia unit, tanks and buyers are already there; only the electrolyser is new. Part of the output on a long-term contract, the rest sold on the market.</td></tr>
+      <tr><td>2. Replace fossil ammonia</td><td>5–8 GW</td><td>2035</td><td>About 1.5–2 million tonnes a year, the Dutch fertiliser ammonia, plus the renewable hydrogen that EU law requires for industry. Modules added as the electrolyser price falls.</td></tr>
+      <tr><td>3. Winter reserve</td><td>about 23 GW</td><td>2040–2045</td><td>About 9 million tonnes a year for industry, steel, ships and winter power, with tanks for 5 million tonnes.</td></tr>
     </tbody>
   </table></div>
-  <ul>
-    <li><strong>The gap needs support:</strong> per GW, about €30–100 million a year at today's gas price, and about €230–300 million a year at a normal gas price. A carbon contract for difference pays it. The gap shrinks as electrolysers get cheaper, as free CO₂ allowances for fertiliser plants end (by 2034) and as the 42% renewable hydrogen rule creates buyers willing to pay more.</li>
-    <li><strong>Cheaper money helps:</strong> the costs use 5% interest over 20 years. At 4%, about what the Dutch state pays on a 20-year loan, a tonne from today's plant costs about €1,150; with private financing at about 8%, about €1,320. Even at 0% it would cost about €1,010: the plant's price matters most.</li>
-  </ul>
+  <p>At about €1,000 per kW installed, 23 GW of electrolysers cost about €23 billion, spread over 15 years (about €15 billion at €650 per kW); the ammonia units, tanks and power stations are part of the €24 billion a year above.</p>
+  <h3 class="sub-heading">A joint European order book</h3>
+  <p>Prices fall most when several countries order the same standard designs together. Europe already has electrolyser factories, built with EU support, but too few orders to run them at scale. The Netherlands should propose that several countries commit together, through the EU Hydrogen Bank, to buying standard electrolyser designs over 10–15 years, in tenders open to all makers within the EU's existing limits on Chinese stacks. Guaranteed demand is what lets makers invest in mass production; factory subsidies without orders leave factories idle. Buying cheap Chinese machines alone saves less than it seems: installed in Europe they cost about $1,500–2,400 per kW (IEA), and Europe would repeat its solar-panel dependence on a single supplier.</p>
+  <h3 class="sub-heading">An open design competition</h3>
+  <p>An electrolyser is plates, water and direct current. Lower efficiency is acceptable when the power is surplus, and cheap, simple modules matter more than peak performance. An open competition, with a prize and a first order for the winning design, can push a factory-built module towards €300 per kW.</p>
 
-  <h2><span class="num">05</span> What it needs</h2>
-  <p>Most of the proposal fits existing EU rules. The 2024 EU electricity market reform lets countries support clean flexibility, after state-aid approval, and electricity that would otherwise be switched off counts as renewable for green hydrogen and ammonia.</p>
-  <p><strong>How it is paid for.</strong> Stage 1 (about €2.3–2.5 billion) is paid from the Dutch share of EU carbon-market (ETS) revenue, about €0.9–1.3 billion a year in 2023–2025, which EU rules reserve for climate purposes; it is partly committed elsewhere today, so this is a political choice. The EU Innovation Fund and Hydrogen Bank co-fund it. A carbon contract for difference, as Germany already uses for industry, covers the price gap. No new energy tax is needed.</p>
-  <h3 class="sub-heading">From the Dutch government</h3>
+  <h2><span class="num">06</span> What it needs from governments</h2>
+  <p>Less than a public programme, but it goes faster with it:</p>
   <ol class="rules">
-    <li><strong>Set up the company</strong> under public ownership, separate from TenneT, since EU rules do not let grid operators own electrolysers.</li>
-    <li><strong>Fund the first stage, 1 GW of electrolysers by 2030</strong> (about €2.3–2.5 billion), seek state-aid approval for it, and commit now to the later stages, so manufacturers, investors and solar developers see the whole path.</li>
-    <li><strong>Offer a carbon contract for difference</strong> for green ammonia, paid from carbon-market revenue.</li>
     <li><strong>Enforce the EU rule that 42% of industrial hydrogen must be renewable by 2030,</strong> so green ammonia has buyers.</li>
+    <li><strong>Connect flexible users first</strong> and pay them for grid services, as the <a href="/articles/use-the-dutch-power-surplus">companion proposal</a> describes.</li>
+    <li><strong>Permits at existing ammonia and port sites,</strong> where the safety rules and skills already exist.</li>
+    <li><strong>In Brussels, the joint order book and the design competition.</strong> Optionally, carbon-market revenue or a public ammonia company, for example under Gasunie, can carry the first plants before electrolysers are cheap.</li>
   </ol>
-  <h3 class="sub-heading">From the EU</h3>
-  <p>A <strong>joint European order book</strong> for standard electrolysers through the Hydrogen Bank now, and a <strong>European minimum price for renewable electricity</strong> later. A working Dutch first stage is the strongest argument for both.</p>
 
-  <h2><span class="num">06</span> Risks and open questions</h2>
+  <h2><span class="num">07</span> Risks and open questions</h2>
   <ul>
-    <li><strong>Electrolyser costs.</strong> Installed electrolysers cost about $2,000–2,600 per kW outside China in 2024, more than in 2022 (IEA). The IEA expects about 30% less by 2030; if that does not happen, the support needed stays high.</li>
-    <li><strong>Power prices vary from year to year.</strong> 2026 prices so far were far higher than 2025 because of high gas prices, which raises the plant's power cost. Long-term contracts with wind and solar farms can steady this.</li>
-    <li><strong>Size of the surplus.</strong> Prices show when power is cheap, not how much surplus there is. TenneT's data on curtailment and congestion is needed to site the first plants.</li>
+    <li><strong>Electrolyser costs.</strong> Installed electrolysers cost about $2,000–2,600 per kW outside China in 2024, more than in 2022 (IEA). If the price does not halve to about €1,000 per kW, green ammonia stays dearer than ammonia from gas.</li>
+    <li><strong>Power prices vary from year to year.</strong> 2026 prices were far higher than 2025 because of high gas prices. Long-term contracts with wind and solar farms can steady this.</li>
+    <li><strong>Space for solar.</strong> The cheapest system builds 200 GW of solar, our own cap. Dutch roof and land studies should set the real limit; with 120 GW it costs about 3% more.</li>
     <li><strong>Safety.</strong> Ammonia is toxic, so plants and large tanks belong at existing industrial and port sites, not in towns.</li>
+    <li><strong>A model, not a forecast.</strong> Costs are estimates for generic equipment, not supplier quotes, and the model plans with perfect knowledge of the weather.</li>
   </ul>
 
   <div class="en-about">
-    <p><strong>About this analysis.</strong> This is an independent analysis, not an official study. Power prices are real hourly Dutch day-ahead prices for 2024–2026 (<a href="https://energy-charts.info" rel="noopener">Energy-Charts</a>, data from SMARD and the Bundesnetzagentur, CC BY 4.0). Electrolyser costs are from the <a href="https://www.iea.org/reports/global-hydrogen-review-2025" rel="noopener">IEA Global Hydrogen Review 2025</a> ($2,300 per kW today, about $1,600 per kW around 2030). The ammonia unit is costed at about $3,300 per kg of ammonia per hour of capacity plus about 23% for air separation, and the buffer at about $1,200 per kg of hydrogen stored, both from published studies. 5% interest over 20 years, 3% of the investment a year for maintenance, $1.15 per €. The plant's own effect on prices uses the 2025 relation between the Dutch price and residual load in the Netherlands, Germany and Belgium (Energy-Charts); actual market bids were not available. Costs are for a generic large pressurised alkaline electrolyser plant, not a supplier's quote. Existing projects and schemes are as reported up to 2 December 2026 (Shell, RVO, European Commission, Hintco/H2Global). Corrections and comments are very welcome: <span style="user-select:all">contact@happybein.com</span>.</p>
-    <p>Written by the HappyBein team · <a href="https://happybein.com">happybein.com</a> · 2 December 2026</p>
+    <p><strong>About this analysis.</strong> This is an independent analysis, not an official study. <strong>Full system model:</strong> least-cost hour-by-hour linear model (HiGHS), weather from Open-Meteo (ERA5) for 14 Dutch sites in 2010, 2017 and 2025, run back to back; energy use from the CBS energy balance 2024 (about 305 TWh a year of energy delivered in a fully electric system, excluding international bunkers and plastics feedstock); no salt caverns; costs in today's euros with 3% interest above inflation; batteries at €80 per kWh over 20 years; solar capped at 200 GW, wind on land at 15 GW and at sea at 72 GW (our assumptions). Today's bill for the same energy (about €29 billion a year at 2025 prices, CO₂ included) is our rough estimate. <strong>Today's plant calculator:</strong> real hourly Dutch day-ahead prices for 2025 (<a href="https://energy-charts.info" rel="noopener">Energy-Charts</a>, data from SMARD and the Bundesnetzagentur, CC BY 4.0); electrolyser costs from the <a href="https://www.iea.org/reports/global-hydrogen-review-2025" rel="noopener">IEA Global Hydrogen Review 2025</a>; ammonia unit about $3,300 per kg of ammonia per hour of capacity plus about 23% for air separation, buffer about $1,200 per kg of hydrogen stored; 5% interest over 20 years, 3% of the investment a year for maintenance, $1.15 per €. Existing projects and schemes as reported up to 2 December 2026 (Shell, RVO, European Commission, Hintco/H2Global). Corrections and comments are very welcome: <span style="user-select:all">contact@happybein.com</span>.</p>
+    <p>Written by the HappyBein team · <a href="https://happybein.com">happybein.com</a> · 2 December 2026, rewritten 2 January 2027</p>
   </div>
       </div>
 
@@ -177,6 +230,9 @@ import Base from '../../layouts/Base.astro';
   .en-art .summary b { font: 500 .75rem/1.7 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
   @media (max-width: 520px) { .en-art .summary li { grid-template-columns: 1fr; gap: .2rem; } }
   .en-art .note { font-size: .9rem; color: var(--ink-muted); }
+  .en-art .en-video { margin: 1.5rem 0 2rem; }
+  .en-art .en-video figcaption { font: 500 .75rem/1.7 var(--font-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin-bottom: .5rem; }
+  .en-art .en-video video { display: block; width: 100%; height: auto; background: #0e0e0e; border: 1px solid var(--line); }
   .en-art .tbl { overflow-x: auto; margin: 1rem 0; }
   .en-art .tbl table { border-collapse: collapse; width: 100%; font-size: .92rem; font-variant-numeric: tabular-nums; }
   .en-art .tbl th, .en-art .tbl td { text-align: right; padding: .5rem .6rem; border-bottom: 1px solid var(--line); vertical-align: bottom; }
