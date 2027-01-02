@@ -1150,7 +1150,7 @@ Object.assign(window.__yd_extra_en || (window.__yd_extra_en = {}), {
   "a11.card.excerpt": "In sunny and windy hours the Dutch grid throws power away. Four changes to grid rules and tariffs let electrolysers, electric boilers, batteries and electric cars use it, starting in 2027.",
   "a12.date": "January 2027",
   "a12.card.title": "Green Ammonia as a Winter Reserve: the Plan and the Business Case",
-  "a12.card.excerpt": "A fully renewable Netherlands, all energy included, costs about €1,340 per person per year against about €1,630 today. Ammonia in tanks is its winter reserve, and it can start as a business once electrolysers cost about €1,000 per kW. With an 8-minute video.",
+  "a12.card.excerpt": "A fully renewable Netherlands, all energy included, costs about €1,340 per person per year against about €1,630 today. Ammonia in tanks is its winter reserve, and first plants can pay on their own once electrolysers cost about €600–650 per kW. With a 10-minute video.",
 });
 
 Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
@@ -1162,5 +1162,5 @@ Object.assign(window.__yd_extra_fr || (window.__yd_extra_fr = {}), {
   "a11.card.excerpt": "Quand il y a du soleil et du vent, le réseau néerlandais jette de l'électricité. Quatre changements des règles et tarifs du réseau permettent aux électrolyseurs, chaudières électriques, batteries et voitures électriques de l'utiliser, dès 2027.",
   "a12.date": "Janvier 2027",
   "a12.card.title": "L'ammoniac vert comme réserve d'hiver : le plan et le modèle économique (article en anglais)",
-  "a12.card.excerpt": "Des Pays-Bas 100 % renouvelables, toute l'énergie comprise, coûtent environ 1 340 € par personne et par an, contre environ 1 630 € aujourd'hui. L'ammoniac en cuves sert de réserve d'hiver, et cela devient rentable dès que les électrolyseurs coûtent environ 1 000 € par kW. Avec une vidéo de 8 minutes.",
+  "a12.card.excerpt": "Des Pays-Bas 100 % renouvelables, toute l'énergie comprise, coûtent environ 1 340 € par personne et par an, contre environ 1 630 € aujourd'hui. L'ammoniac en cuves sert de réserve d'hiver, et les premières usines deviennent rentables dès que les électrolyseurs coûtent environ 600 à 650 € par kW. Avec une vidéo de 10 minutes.",
 });
